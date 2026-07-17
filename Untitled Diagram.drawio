@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;align=right;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Current Starved Ring Oscillator&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;align=right;fillColor=none;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Current Starved Ring Oscillator&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="100" width="400" x="240" y="358" as="geometry" />
         </mxCell>
         <mxCell id="WD3yLLX_CVK1S44ZZkK2-44" edge="1" parent="1" source="WD3yLLX_CVK1S44ZZkK2-1" style="edgeStyle=none;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;endArrow=box;endFill=0;">
@@ -12,7 +12,7 @@
             <mxPoint x="80" y="393.67" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-45" connectable="0" parent="WD3yLLX_CVK1S44ZZkK2-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=16;" value="V&lt;sub&gt;Ctrl&lt;/sub&gt;" vertex="1">
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-45" connectable="0" parent="WD3yLLX_CVK1S44ZZkK2-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=16;labelBackgroundColor=none;" value="V&lt;sub&gt;Ctrl&lt;/sub&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.2198" y="-1" as="geometry">
             <mxPoint x="-11" y="17" as="offset" />
           </mxGeometry>
@@ -113,7 +113,7 @@
             <mxPoint x="18" y="17" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontStyle=1;fontSize=16;" value="Counter" vertex="1">
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontStyle=1;fontSize=16;fillColor=none;" value="Counter" vertex="1">
           <mxGeometry height="60" width="120" x="480" y="494" as="geometry" />
         </mxCell>
         <mxCell id="WD3yLLX_CVK1S44ZZkK2-37" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;entryX=0;entryY=0.25;entryDx=0;entryDy=0;startArrow=oval;startFill=1;" target="WD3yLLX_CVK1S44ZZkK2-34" value="">
