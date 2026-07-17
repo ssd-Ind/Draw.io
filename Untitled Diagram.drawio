@@ -66,39 +66,10 @@
             <mxPoint x="430" y="163.99714285714288" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-20" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="50" width="323" x="270" y="370" as="geometry" />
-        </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-15" parent="WD3yLLX_CVK1S44ZZkK2-20" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2" value="" vertex="1">
-          <mxGeometry height="50" width="64.72945891783567" as="geometry" />
-        </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-16" parent="WD3yLLX_CVK1S44ZZkK2-20" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2" value="" vertex="1">
-          <mxGeometry height="50" width="64.72945891783567" x="64.72945891783567" as="geometry" />
-        </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-17" parent="WD3yLLX_CVK1S44ZZkK2-20" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2" value="" vertex="1">
-          <mxGeometry height="50" width="64.72945891783567" x="128.81162324649299" as="geometry" />
-        </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-18" parent="WD3yLLX_CVK1S44ZZkK2-20" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2" value="" vertex="1">
-          <mxGeometry height="50" width="64.72945891783567" x="193.54108216432866" as="geometry" />
-        </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-21" edge="1" parent="WD3yLLX_CVK1S44ZZkK2-20" source="WD3yLLX_CVK1S44ZZkK2-19" style="edgeStyle=orthogonalEdgeStyle;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="WD3yLLX_CVK1S44ZZkK2-15">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="343" y="25" />
-              <mxPoint x="343" y="70" />
-              <mxPoint x="-20" y="70" />
-              <mxPoint x="-20" y="25" />
-            </Array>
-            <mxPoint x="320" y="90" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-19" parent="WD3yLLX_CVK1S44ZZkK2-20" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2" value="" vertex="1">
-          <mxGeometry height="50" width="64.72945891783567" x="258.2705410821643" as="geometry" />
-        </mxCell>
         <mxCell id="WD3yLLX_CVK1S44ZZkK2-39" edge="1" parent="1" source="WD3yLLX_CVK1S44ZZkK2-34" style="edgeStyle=none;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;dashed=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="WD3yLLX_CVK1S44ZZkK2-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-47" connectable="0" parent="WD3yLLX_CVK1S44ZZkK2-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=16;" value="F&lt;sub&gt;Ref&lt;/sub&gt;" vertex="1">
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-47" connectable="0" parent="WD3yLLX_CVK1S44ZZkK2-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=16;labelBackgroundColor=none;" value="F&lt;sub&gt;Ref&lt;/sub&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.1276" as="geometry">
             <mxPoint x="-64" y="1" as="offset" />
           </mxGeometry>
@@ -108,7 +79,7 @@
             <mxPoint x="650" y="523.6666666666667" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WD3yLLX_CVK1S44ZZkK2-53" connectable="0" parent="WD3yLLX_CVK1S44ZZkK2-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=16;" value="Counter Code" vertex="1">
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-53" connectable="0" parent="WD3yLLX_CVK1S44ZZkK2-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontStyle=1;fontSize=16;labelBackgroundColor=none;" value="Counter Code" vertex="1">
           <mxGeometry relative="1" x="0.6537" y="1" as="geometry">
             <mxPoint x="18" y="17" as="offset" />
           </mxGeometry>
@@ -153,6 +124,32 @@
         </mxCell>
         <mxCell id="WD3yLLX_CVK1S44ZZkK2-54" parent="1" style="verticalLabelPosition=top;verticalAlign=bottom;shape=mxgraph.electrical.signal_sources.vdd;shadow=0;dashed=0;align=center;strokeWidth=1;fontSize=24;html=1;flipV=1;legacyAnchorPoints=0;" value="V&lt;sub&gt;dd&lt;/sub&gt;" vertex="1">
           <mxGeometry height="15" width="60" x="280" y="131" as="geometry" />
+        </mxCell>
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-15" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="50" width="64.72945891783567" x="270" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-16" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="50" width="64.72945891783567" x="334.7294589178357" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-17" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="50" width="64.72945891783567" x="398.811623246493" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-18" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="50" width="64.72945891783567" x="463.54108216432866" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-21" edge="1" parent="1" source="WD3yLLX_CVK1S44ZZkK2-19" style="edgeStyle=orthogonalEdgeStyle;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="WD3yLLX_CVK1S44ZZkK2-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="613" y="395" />
+              <mxPoint x="613" y="440" />
+              <mxPoint x="250" y="440" />
+              <mxPoint x="250" y="395" />
+            </Array>
+            <mxPoint x="590" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WD3yLLX_CVK1S44ZZkK2-19" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.logic_gates.inverter_2;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="50" width="64.72945891783567" x="528.2705410821643" y="370" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
