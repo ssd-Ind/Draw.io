@@ -1,0 +1,1161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1600 800"
+   width="100%"
+   height="100%"
+   version="1.1"
+   id="svg81"
+   sodipodi:docname="gemini-svg.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview81"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.0144357"
+     inkscape:cx="805.86675"
+     inkscape:cy="394.80078"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g27" />
+  <!-- Background Color -->
+  <!-- Fonts & Global Styles -->
+  <defs
+     id="defs4">
+    <style
+       id="style1">
+      .title-text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: bold; font-size: 14px; }
+      .body-text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; fill: #222; }
+      .label-text { font-family: 'Courier New', Courier, monospace; font-weight: bold; font-size: 13px; }
+      .value-text { font-family: sans-serif; font-size: 12px; font-weight: bold; }
+      
+      /* Block Specific Styles */
+      .bgr-stroke { stroke: #C8963E; stroke-width: 2; fill: none; }
+      .avdd-stroke { stroke: #1D4E89; stroke-width: 2; fill: none; }
+      .dvdd-stroke { stroke: #701A48; stroke-width: 2; fill: none; }
+      .digital-stroke { stroke: #2D6A4F; stroke-width: 2; fill: none; }
+      
+      /* Signal Path Colors */
+      .sig-vref { stroke: #8B0000; stroke-width: 2; fill: none; }
+      .sig-vout0p6v { stroke: #8F2D56; stroke-width: 2; fill: none; }
+      .sig-digital { stroke: #2D6A4F; stroke-width: 2; fill: none; }
+      .sig-avdd-out { stroke: #1D4E89; stroke-width: 2; fill: none; }
+      .sig-dvdd-out { stroke: #701A48; stroke-width: 2; fill: none; }
+      
+      /* Markers */
+      .arrow-vref { fill: #8B0000; }
+      .arrow-digital { fill: #2D6A4F; }
+      .arrow-avdd { fill: #1D4E89; }
+      .arrow-dvdd { fill: #701A48; }
+    </style>
+    <!-- Markers for Port Pins / Directional Arrows -->
+    <marker
+       id="arr-in-vref"
+       viewBox="0 0 10 10"
+       refX="0"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="0">
+      <path
+         d="M 10 0 L 0 5 L 10 10 Z"
+         fill="#8B0000"
+         id="path1" />
+    </marker>
+    <marker
+       id="arr-in-dig"
+       viewBox="0 0 10 10"
+       refX="0"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="0">
+      <path
+         d="M 10 0 L 0 5 L 10 10 Z"
+         fill="#2D6A4F"
+         id="path2" />
+    </marker>
+    <marker
+       id="arr-out-avdd"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="0">
+      <path
+         d="M 0 0 L 10 5 L 0 10 Z"
+         fill="#1D4E89"
+         id="path3" />
+    </marker>
+    <marker
+       id="arr-out-dvdd"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="0">
+      <path
+         d="M 0 0 L 10 5 L 0 10 Z"
+         fill="#701A48"
+         id="path4" />
+    </marker>
+  </defs>
+  <!-- ========================================== -->
+  <!--           CALLOUT / TEXT BOXES            -->
+  <!-- ========================================== -->
+  <!-- Reference Generator Box -->
+  <g
+     transform="translate(20, 270)"
+     id="g7">
+    <rect
+       width="210"
+       height="70"
+       fill="#FCEFD2"
+       stroke="#C8963E"
+       stroke-width="1"
+       id="rect4" />
+    <text
+       x="8"
+       y="20"
+       class="title-text"
+       fill="#000"
+       id="text4">Reference Generator:</text>
+    <text
+       x="8"
+       y="38"
+       class="body-text"
+       id="text5">1.2V VREF input scaled and</text>
+    <text
+       x="8"
+       y="52"
+       class="body-text"
+       id="text6">buffered to a precise 0.6V</text>
+    <text
+       x="8"
+       y="66"
+       class="body-text"
+       id="text7">baseline (VOUT_0P6V).</text>
+    <path
+       d="m 149.36609,70.35277 170.54404,90.85281"
+       stroke="#c8963e"
+       stroke-width="0.614686"
+       fill="none"
+       id="path7" />
+  </g>
+  <!-- AVDD Monitoring Path Box -->
+  <g
+     transform="translate(1325.9084,127.53323)"
+     id="g12">
+    <rect
+       width="260"
+       height="90"
+       fill="#e2edf8"
+       stroke="#1d4e89"
+       stroke-width="1"
+       id="rect7"
+       x="1.1816839"
+       y="-44.903988" />
+    <text
+       x="11.181684"
+       y="-24.903988"
+       class="title-text"
+       fill="#000000"
+       id="text8">AVDD Monitoring Path:</text>
+    <text
+       x="11.181684"
+       y="-6.9039884"
+       class="body-text"
+       id="text9">Resistor array scales</text>
+    <text
+       x="11.181684"
+       y="7.0960116"
+       class="body-text"
+       id="text10">1.8V nominal AVDD down to</text>
+    <text
+       x="11.181684"
+       y="21.096012"
+       class="body-text"
+       id="text11">0.522V (High Tap) and</text>
+    <text
+       x="11.181684"
+       y="35.096012"
+       class="body-text"
+       id="text12">0.672V (Low Tap).</text>
+    <path
+       d="M 10.135106,44.861397 -123.22226,72.782621"
+       stroke="#1d4e89"
+       stroke-width="0.626057"
+       fill="none"
+       id="path12" />
+  </g>
+  <!-- DVDD Monitoring Path Box -->
+  <g
+     transform="translate(1331.8169,497.1935)"
+     id="g17">
+    <rect
+       width="260"
+       height="90"
+       fill="#f3e1ec"
+       stroke="#701a48"
+       stroke-width="1"
+       id="rect12"
+       x="0"
+       y="0" />
+    <text
+       x="10"
+       y="20"
+       class="title-text"
+       fill="#000000"
+       id="text13">DVDD Monitoring Path:</text>
+    <text
+       x="10"
+       y="38"
+       class="body-text"
+       id="text14">Resistor array scales 0.8V</text>
+    <text
+       x="10"
+       y="52"
+       class="body-text"
+       id="text15">nominal DVDD down to</text>
+    <text
+       x="10"
+       y="66"
+       class="body-text"
+       id="text16">0.503V (High Tap) and</text>
+    <text
+       x="10"
+       y="80"
+       class="body-text"
+       id="text17">0.703V (Low Tap).</text>
+    <path
+       d="M -0.10018498,85.995976 -130.71221,151.60373"
+       stroke="#701a48"
+       stroke-width="0.820854"
+       fill="none"
+       id="path17" />
+  </g>
+  <!-- Digital Interface Box -->
+  <g
+     transform="translate(1250, 400)"
+     id="g21">
+    <rect
+       width="310"
+       height="55"
+       fill="#eaf4ec"
+       stroke="#2d6a4f"
+       stroke-width="1"
+       id="rect17"
+       x="-829.54211"
+       y="242.24519" />
+    <text
+       x="-819.54211"
+       y="262.24521"
+       class="title-text"
+       fill="#000000"
+       id="text18">Digital Interface:</text>
+    <text
+       x="-702.72528"
+       y="262.24521"
+       class="body-text"
+       id="text19">4-bit trim buses</text>
+    <text
+       x="-819.54211"
+       y="278.24521"
+       class="body-text"
+       id="text20">(OHVDET, OLVDET, BUF_TRIM)</text>
+    <text
+       x="-819.54211"
+       y="292.24521"
+       class="body-text"
+       id="text21">control analog calibration.</text>
+  </g>
+  <!-- ========================================== -->
+  <!--           BLOCK 1: BGR_BUF                 -->
+  <!-- ========================================== -->
+  <g
+     transform="translate(340, 160)"
+     id="g35">
+    <!-- Main Outer Box -->
+    <rect
+       width="320"
+       height="420"
+       class="bgr-stroke"
+       stroke-width="3"
+       id="rect21" />
+    <rect
+       x="5"
+       y="5"
+       width="310"
+       height="410"
+       stroke="#C8963E"
+       stroke-width="1"
+       fill="none"
+       id="rect22" />
+    <text
+       x="60"
+       y="240"
+       font-family="sans-serif"
+       font-weight="bold"
+       font-size="20"
+       fill="#000"
+       id="text22">BGR_BUF</text>
+    <!-- Internal Op-Amp -->
+    <g
+       transform="translate(50, 40)"
+       id="g24">
+      <path
+         d="M 0 0 L 80 40 L 0 80 Z"
+         class="bgr-stroke"
+         id="path22" />
+      <text
+         x="8"
+         y="25"
+         font-size="18"
+         font-family="sans-serif"
+         fill="#C8963E"
+         id="text23">-</text>
+      <text
+         x="8"
+         y="65"
+         font-size="18"
+         font-family="sans-serif"
+         fill="#C8963E"
+         id="text24">+</text>
+      <!-- Feedback loop and inner routing -->
+      <path
+         d="M 0 60 L -20 60 L -20 110 L 110 110 L 110 40 L 80 40"
+         class="bgr-stroke"
+         id="path24" />
+    </g>
+    <!-- PMOS Transistor Pass Element -->
+    <g
+       transform="translate(160,60)"
+       id="g27">
+      <path
+         d="M 29.90525,30.050615 V 43.37521 h 30.196188"
+         class="bgr-stroke"
+         id="path81" />
+      <path
+         d="M -10,20 H 20 M 20,0 V 40 M 30,0 v 40"
+         class="bgr-stroke"
+         id="path25" />
+      <!-- Source to Supply -->
+      <path
+         d="M 29.768661,3.873094 V -4.1535452 H 60.247294"
+         class="bgr-stroke"
+         id="path26" />
+      <!-- Drain to Resistor Array -->
+      <!-- Substrate Arrow/Circle placeholder or minimal PMOS bulb -->
+      <circle
+         cx="17"
+         cy="20"
+         r="3"
+         fill="none"
+         class="bgr-stroke"
+         id="circle27" />
+    </g>
+    <!-- Power / Ground Rails inside BGR -->
+    <!-- VDD Top Rail -->
+    <path
+       d="M 220,4.7267354 V 55.997046"
+       class="bgr-stroke"
+       id="path28" />
+    <path
+       d="m 218.85677,103.53766 v 46.1743"
+       class="bgr-stroke"
+       id="path28-8"
+       style="fill:none;stroke:#c8963e;stroke-width:2.48124" />
+    <line
+       x1="225"
+       y1="0"
+       x2="255"
+       y2="0"
+       class="bgr-stroke"
+       id="line28" />
+    <!-- Resistor Array Block -->
+    <g
+       transform="translate(198,150)"
+       id="g28">
+      <rect
+         width="40"
+         height="190"
+         class="bgr-stroke"
+         id="rect28"
+         x="0"
+         y="0" />
+      <text
+         x="25"
+         y="120"
+         font-family="sans-serif"
+         font-size="13px"
+         fill="#000000"
+         transform="rotate(-90,25,120)"
+         text-anchor="middle"
+         id="text28">RESISTOR ARRAY</text>
+    </g>
+    <!-- Ground Connection Bottom -->
+    <path
+       d="m 218,340 v 20"
+       class="bgr-stroke"
+       id="path29" />
+    <path
+       d="m 203,360 h 30 l -15,15 z"
+       fill="none"
+       class="bgr-stroke"
+       id="path30" />
+    <!-- Mux / Tap Selector Symbol -->
+    <g
+       transform="translate(260, 210)"
+       id="g34">
+      <path
+         d="M 0 10 L 20 0 L 20 50 L 0 40 Z"
+         class="bgr-stroke"
+         id="path31" />
+      <line
+         x1="20"
+         y1="25"
+         x2="40"
+         y2="25"
+         class="bgr-stroke"
+         id="line31" />
+      <line
+         x1="-22.897598"
+         y1="25"
+         x2="0"
+         y2="25"
+         class="bgr-stroke"
+         id="line32" />
+      <!-- Selector control lines -->
+      <line
+         x1="10"
+         y1="45"
+         x2="10"
+         y2="60"
+         class="bgr-stroke"
+         id="line33" />
+      <line
+         x1="15"
+         y1="43"
+         x2="15"
+         y2="60"
+         class="bgr-stroke"
+         id="line34" />
+    </g>
+  </g>
+  <!-- BGR External Interface Ports -->
+  <!-- VREF Input -->
+  <path
+     d="M 260 240 L 390 240"
+     class="sig-vref"
+     marker-start="url(#arr-in-vref)"
+     id="path35" />
+  <text
+     x="280"
+     y="235"
+     class="value-text"
+     fill="#8B0000"
+     id="text35">1.2 V</text>
+  <text
+     x="220"
+     y="244"
+     class="label-text"
+     fill="#8B0000"
+     id="text36">VREF</text>
+  <!-- BUF_TRIM Input -->
+  <path
+     d="M 310 460 L 340 460"
+     class="sig-digital"
+     marker-start="url(#arr-in-dig)"
+     id="path36" />
+  <text
+     x="310"
+     y="445"
+     class="label-text"
+     fill="#2D6A4F"
+     text-anchor="end"
+     id="text37">BUF_TRIM</text>
+  <text
+     x="310"
+     y="458"
+     class="label-text"
+     fill="#2D6A4F"
+     text-anchor="end"
+     id="text38">&lt;3:0&gt;</text>
+  <!-- ========================================== -->
+  <!--           BLOCK 2: AVDD MONITOR            -->
+  <!-- ========================================== -->
+  <g
+     transform="translate(750, 15)"
+     id="g56">
+    <!-- Main Outer Container -->
+    <rect
+       width="450"
+       height="310"
+       class="avdd-stroke"
+       stroke-width="3"
+       id="rect38" />
+    <!-- Top & Bottom Rails -->
+    <text
+       x="30"
+       y="30"
+       class="label-text"
+       fill="#1D4E89"
+       id="text39">AVDD</text>
+    <path
+       d="M 45 35 L 45 50"
+       class="avdd-stroke"
+       id="path39" />
+    <line
+       x1="35"
+       y1="35"
+       x2="55"
+       y2="35"
+       class="avdd-stroke"
+       id="line39" />
+    <text
+       x="30"
+       y="295"
+       class="label-text"
+       fill="#1D4E89"
+       id="text40">AVSS</text>
+    <path
+       d="M 45 260 L 45 275"
+       class="avdd-stroke"
+       id="path40" />
+    <line
+       x1="35"
+       y1="275"
+       x2="55"
+       y2="275"
+       class="avdd-stroke"
+       id="line40" />
+    <!-- Resistor Array AVDD -->
+    <g
+       transform="translate(25, 50)"
+       id="g41">
+      <rect
+         width="35"
+         height="210"
+         class="avdd-stroke"
+         id="rect40" />
+      <text
+         x="22"
+         y="105"
+         font-family="sans-serif"
+         font-weight="bold"
+         font-size="13"
+         fill="#1D4E89"
+         transform="rotate(-90, 22, 105)"
+         text-anchor="middle"
+         id="text41">RESISTOR ARRAY AVDD</text>
+    </g>
+    <!-- Internal Taps and Node Voltages -->
+    <text
+       x="70"
+       y="70"
+       class="value-text"
+       fill="#1D4E89"
+       id="text42">0.522 V</text>
+    <text
+       x="64"
+       y="96"
+       class="label-text"
+       fill="#000000"
+       id="text43">REF_VOD_AVDD_H</text>
+    <path
+       d="m 60,83 h 90"
+       class="avdd-stroke"
+       id="path43" />
+    <text
+       x="70"
+       y="195"
+       class="label-text"
+       fill="#000"
+       id="text44">REF_VOD_AVDD_L</text>
+    <text
+       x="70"
+       y="223"
+       class="value-text"
+       fill="#1d4e89"
+       id="text45">0.672 V</text>
+    <path
+       d="m 60,207 h 90"
+       class="avdd-stroke"
+       id="path45" />
+    <!-- Upper Comparator -->
+    <g
+       transform="translate(150, 65)"
+       id="g47">
+      <path
+         d="M 0 0 L 70 35 L 0 70 Z"
+         class="avdd-stroke"
+         id="path46" />
+      <text
+         x="8"
+         y="22"
+         font-size="16"
+         fill="#1D4E89"
+         id="text46">+</text>
+      <text
+         x="8"
+         y="58"
+         font-size="16"
+         fill="#1D4E89"
+         id="text47">-</text>
+      <!-- Hysteresis icon -->
+      <path
+         d="M 25 45 L 35 45 L 35 25 M 35 25 L 45 25"
+         class="avdd-stroke"
+         stroke-width="1.5"
+         id="path47" />
+    </g>
+    <!-- Lower Comparator -->
+    <g
+       transform="translate(150, 155)"
+       id="g49">
+      <path
+         d="M 0 0 L 70 35 L 0 70 Z"
+         class="avdd-stroke"
+         id="path48" />
+      <text
+         x="8"
+         y="22"
+         font-size="16"
+         fill="#1D4E89"
+         id="text48">+</text>
+      <text
+         x="8"
+         y="58"
+         font-size="16"
+         fill="#1D4E89"
+         id="text49">-</text>
+      <!-- Hysteresis icon -->
+      <path
+         d="M 25 45 L 35 45 L 35 25 M 35 25 L 45 25"
+         class="avdd-stroke"
+         stroke-width="1.5"
+         id="path49" />
+    </g>
+    <!-- Reference Routing to Comps -->
+    <text
+       x="70"
+       y="135"
+       class="value-text"
+       fill="#1D4E89"
+       id="text50">0.6 V</text>
+    <path
+       d="M 130 120 L 150 120"
+       class="avdd-stroke"
+       id="path50" />
+    <path
+       d="M 130 165 L 150 165"
+       class="avdd-stroke"
+       id="path51" />
+    <path
+       d="M 130 120 L 130 165"
+       class="avdd-stroke"
+       id="path52" />
+    <!-- H-L Blocks -->
+    <g
+       transform="translate(250, 80)"
+       id="g52">
+      <rect
+         width="50"
+         height="40"
+         class="avdd-stroke"
+         id="rect52" />
+      <text
+         x="25"
+         y="25"
+         class="title-text"
+         text-anchor="middle"
+         id="text52">H-L</text>
+      <line
+         x1="-30"
+         y1="20"
+         x2="0"
+         y2="20"
+         class="avdd-stroke"
+         id="line52" />
+    </g>
+    <g
+       transform="translate(250, 170)"
+       id="g53">
+      <rect
+         width="50"
+         height="40"
+         class="avdd-stroke"
+         id="rect53" />
+      <text
+         x="25"
+         y="25"
+         class="title-text"
+         text-anchor="middle"
+         id="text53">H-L</text>
+      <line
+         x1="-30"
+         y1="20"
+         x2="0"
+         y2="20"
+         class="avdd-stroke"
+         id="line53" />
+    </g>
+    <!-- Output Logic Block -->
+    <g
+       transform="translate(340, 50)"
+       id="g55">
+      <rect
+         width="35"
+         height="210"
+         class="avdd-stroke"
+         id="rect54" />
+      <text
+         x="-99"
+         y="20"
+         font-family="sans-serif"
+         font-weight="bold"
+         font-size="14px"
+         fill="#1d4e89"
+         transform="rotate(-90)"
+         text-anchor="middle"
+         id="text54">OUTPUT LOGIC</text>
+      <!-- Connections from H-L -->
+      <line
+         x1="-39.240768"
+         y1="50.369278"
+         x2="0.75923157"
+         y2="50.369278"
+         class="avdd-stroke"
+         id="line54" />
+      <line
+         x1="-39.240768"
+         y1="140.36928"
+         x2="0.75923157"
+         y2="140.36928"
+         class="avdd-stroke"
+         id="line55" />
+    </g>
+    <!-- Outputs -->
+    <path
+       d="M 375 100 L 470 100"
+       class="sig-avdd-out"
+       marker-end="url(#arr-out-avdd)"
+       id="path55" />
+    <text
+       x="480"
+       y="104"
+       class="label-text"
+       fill="#000"
+       id="text55">HVDETL_AVDD</text>
+    <path
+       d="M 375 210 L 470 210"
+       class="sig-avdd-out"
+       marker-end="url(#arr-out-avdd)"
+       id="path56" />
+    <text
+       x="480"
+       y="214"
+       class="label-text"
+       fill="#000"
+       id="text56">VDETL_AVDD</text>
+  </g>
+  <!-- ========================================== -->
+  <!--           BLOCK 3: DVDD MONITOR            -->
+  <!-- ========================================== -->
+  <g
+     transform="translate(750, 465)"
+     id="g74">
+    <!-- Main Outer Container -->
+    <rect
+       width="450"
+       height="310"
+       class="dvdd-stroke"
+       stroke-width="3"
+       id="rect56" />
+    <!-- Top & Bottom Rails -->
+    <text
+       x="30"
+       y="30"
+       class="label-text"
+       fill="#701A48"
+       id="text57">DVDD</text>
+    <path
+       d="M 45 35 L 45 50"
+       class="dvdd-stroke"
+       id="path57" />
+    <line
+       x1="35"
+       y1="35"
+       x2="55"
+       y2="35"
+       class="dvdd-stroke"
+       id="line57" />
+    <text
+       x="30"
+       y="295"
+       class="label-text"
+       fill="#701A48"
+       id="text58">DVSS</text>
+    <path
+       d="M 45 260 L 45 275"
+       class="dvdd-stroke"
+       id="path58" />
+    <line
+       x1="35"
+       y1="275"
+       x2="55"
+       y2="275"
+       class="dvdd-stroke"
+       id="line58" />
+    <!-- Resistor Array DVDD -->
+    <g
+       transform="translate(25, 50)"
+       id="g59">
+      <rect
+         width="35"
+         height="210"
+         class="dvdd-stroke"
+         id="rect58" />
+      <text
+         x="22"
+         y="105"
+         font-family="sans-serif"
+         font-weight="bold"
+         font-size="13"
+         fill="#701A48"
+         transform="rotate(-90, 22, 105)"
+         text-anchor="middle"
+         id="text59">RESISTOR ARRAY DVDD</text>
+    </g>
+    <!-- Internal Taps and Node Voltages -->
+    <text
+       x="70"
+       y="76"
+       class="value-text"
+       fill="#701a48"
+       id="text60">0.503 V</text>
+    <text
+       x="70"
+       y="92"
+       class="label-text"
+       fill="#000000"
+       id="text61">REF_VOD_DVDD_H</text>
+    <path
+       d="m 60,81 h 90"
+       class="dvdd-stroke"
+       id="path61" />
+    <text
+       x="64"
+       y="201"
+       class="label-text"
+       fill="#000000"
+       id="text62">REF_VOD_DVDD_L</text>
+    <text
+       x="70"
+       y="221"
+       class="value-text"
+       fill="#701a48"
+       id="text63">0.703 V</text>
+    <path
+       d="m 60,207 h 90"
+       class="dvdd-stroke"
+       id="path63" />
+    <!-- Upper Comparator -->
+    <g
+       transform="translate(150, 65)"
+       id="g65">
+      <path
+         d="M 0 0 L 70 35 L 0 70 Z"
+         class="dvdd-stroke"
+         id="path64" />
+      <text
+         x="8"
+         y="22"
+         font-size="16"
+         fill="#701A48"
+         id="text64">+</text>
+      <text
+         x="8"
+         y="58"
+         font-size="16"
+         fill="#701A48"
+         id="text65">-</text>
+      <path
+         d="M 25 45 L 35 45 L 35 25 M 35 25 L 45 25"
+         class="dvdd-stroke"
+         stroke-width="1.5"
+         id="path65" />
+    </g>
+    <!-- Lower Comparator -->
+    <g
+       transform="translate(150, 155)"
+       id="g67">
+      <path
+         d="M 0 0 L 70 35 L 0 70 Z"
+         class="dvdd-stroke"
+         id="path66" />
+      <text
+         x="8"
+         y="22"
+         font-size="16"
+         fill="#701A48"
+         id="text66">+</text>
+      <text
+         x="8"
+         y="58"
+         font-size="16"
+         fill="#701A48"
+         id="text67">-</text>
+      <path
+         d="M 25 45 L 35 45 L 35 25 M 35 25 L 45 25"
+         class="dvdd-stroke"
+         stroke-width="1.5"
+         id="path67" />
+    </g>
+    <!-- Reference Routing to Comps -->
+    <text
+       x="70"
+       y="135"
+       class="value-text"
+       fill="#701A48"
+       id="text68">0.6 V</text>
+    <path
+       d="M 130 120 L 150 120"
+       class="dvdd-stroke"
+       id="path68" />
+    <path
+       d="M 130 165 L 150 165"
+       class="dvdd-stroke"
+       id="path69" />
+    <path
+       d="M 130 120 L 130 165"
+       class="dvdd-stroke"
+       id="path70" />
+    <!-- H-L Blocks -->
+    <g
+       transform="translate(250, 80)"
+       id="g70">
+      <rect
+         width="50"
+         height="40"
+         class="dvdd-stroke"
+         id="rect70" />
+      <text
+         x="25"
+         y="25"
+         class="title-text"
+         text-anchor="middle"
+         id="text70">H-L</text>
+      <line
+         x1="-30"
+         y1="20"
+         x2="0"
+         y2="20"
+         class="dvdd-stroke"
+         id="line70" />
+    </g>
+    <g
+       transform="translate(250, 170)"
+       id="g71">
+      <rect
+         width="50"
+         height="40"
+         class="dvdd-stroke"
+         id="rect71" />
+      <text
+         x="25"
+         y="25"
+         class="title-text"
+         text-anchor="middle"
+         id="text71">H-L</text>
+      <line
+         x1="-30"
+         y1="20"
+         x2="0"
+         y2="20"
+         class="dvdd-stroke"
+         id="line71" />
+    </g>
+    <!-- Output Logic Block -->
+    <g
+       transform="translate(340,50)"
+       id="g73">
+      <rect
+         width="35"
+         height="210"
+         class="dvdd-stroke"
+         id="rect72"
+         x="0"
+         y="0" />
+      <text
+         x="-113"
+         y="20"
+         font-family="sans-serif"
+         font-weight="bold"
+         font-size="14px"
+         fill="#701a48"
+         transform="rotate(-90)"
+         text-anchor="middle"
+         id="text72">OUTPUT LOGIC</text>
+      <line
+         x1="-40.153618"
+         y1="50.369278"
+         x2="-0.15361881"
+         y2="50.369278"
+         class="dvdd-stroke"
+         id="line72" />
+      <line
+         x1="-40.153618"
+         y1="140.36928"
+         x2="-0.15361881"
+         y2="140.36928"
+         class="dvdd-stroke"
+         id="line73" />
+    </g>
+    <!-- Outputs -->
+    <path
+       d="M 375 100 L 470 100"
+       class="sig-dvdd-out"
+       marker-end="url(#arr-out-dvdd)"
+       id="path73" />
+    <text
+       x="480"
+       y="104"
+       class="label-text"
+       fill="#000"
+       id="text73">HVDETL_DVDD</text>
+    <path
+       d="M 375 210 L 470 210"
+       class="sig-dvdd-out"
+       marker-end="url(#arr-out-dvdd)"
+       id="path74" />
+    <text
+       x="480"
+       y="214"
+       class="label-text"
+       fill="#000"
+       id="text74">VDETL_DVDD</text>
+  </g>
+  <!-- ========================================== -->
+  <!--        INTER-BLOCK CENTRAL ROUTING         -->
+  <!-- ========================================== -->
+  <!-- Central 0.6V reference baseline distribution wire -->
+  <g
+     fill="none"
+     id="g76"
+     transform="matrix(1,0,0,1.0320819,0,-42.057573)">
+    <path
+       d="m 640,423.48551 h 70 V 190.13828 h 170"
+       stroke="#8f2d56"
+       stroke-width="2.1338"
+       id="path75" />
+    <path
+       d="M 710,385 V 630 H 880"
+       stroke="#8f2d56"
+       stroke-width="2"
+       id="path76" />
+  </g>
+  <!-- Wire Nodes/Junctions -->
+  <circle
+     cx="708.8183"
+     cy="395.27179"
+     r="4"
+     fill="#8f2d56"
+     id="circle76" />
+  <!-- Center Labels -->
+  <text
+     x="668"
+     y="409"
+     class="value-text"
+     fill="#c8963e"
+     id="text76">0.6 V</text>
+  <text
+     x="638"
+     y="390"
+     class="label-text"
+     fill="#000000"
+     id="text77">VOUT_0P6V</text>
+  <!-- ========================================== -->
+  <!--         DIGITAL CALIBRATION BUSES          -->
+  <!-- ========================================== -->
+  <!-- AVDD Digital Trim Inputs -->
+  <g
+     transform="translate(490,45)"
+     id="g78">
+    <path
+       d="M -20,0 H 260 V 30"
+       class="sig-digital"
+       marker-start="url(#arr-in-dig)"
+       id="path77" />
+    <text
+       x="-25"
+       y="5"
+       class="label-text"
+       fill="#2d6a4f"
+       text-anchor="end"
+       id="text78">OHVDET_AVDD &lt;3:0&gt;</text>
+  </g>
+  <g
+     transform="translate(510,95)"
+     id="g79">
+    <path
+       d="M -20,0 H 240 V 30"
+       class="sig-digital"
+       marker-start="url(#arr-in-dig)"
+       id="path78" />
+    <text
+       x="-25"
+       y="5"
+       class="label-text"
+       fill="#2d6a4f"
+       text-anchor="end"
+       id="text79">OLVDET_AVDD &lt;3:0&gt;</text>
+  </g>
+  <!-- DVDD Digital Trim Inputs -->
+  <g
+     transform="translate(490,767)"
+     id="g80">
+    <path
+       d="M -20,0 H 260 V -120"
+       class="sig-digital"
+       marker-start="url(#arr-in-dig)"
+       id="path79" />
+    <text
+       x="-25"
+       y="5"
+       class="label-text"
+       fill="#2d6a4f"
+       text-anchor="end"
+       id="text80">OLVDET_DVDD &lt;3:0&gt;</text>
+  </g>
+  <g
+     transform="translate(510,735)"
+     id="g81">
+    <path
+       d="M -20,0 H 240 V -120"
+       class="sig-digital"
+       marker-start="url(#arr-in-dig)"
+       id="path80" />
+    <text
+       x="-25"
+       y="5"
+       class="label-text"
+       fill="#2d6a4f"
+       text-anchor="end"
+       id="text81">OHVDET_DVDD &lt;3:0&gt;</text>
+  </g>
+</svg>
