@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 500 300"
+   width="100%"
+   height="100%"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="Eye_Open.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.69"
+     inkscape:cx="249.81413"
+     inkscape:cy="150"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="eye-diagram" />
+  <!-- Clean background -->
+  <defs
+     id="defs3">
+    <!-- Smooth horizontal gradient spanning from blue to vivid green -->
+    <linearGradient
+       id="wideEyeGrad"
+       x1="0%"
+       y1="0%"
+       x2="100%"
+       y2="0%">
+      <stop
+         offset="0%"
+         stop-color="#3498db"
+         id="stop1" />
+      <stop
+         offset="50%"
+         stop-color="#4fd1c5"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#48bb78"
+         id="stop3" />
+    </linearGradient>
+  </defs>
+  <!-- Title -->
+  <text
+     x="250"
+     y="35"
+     font-family="'Helvetica Neue', Arial, sans-serif"
+     font-size="22"
+     font-weight="bold"
+     fill="#111827"
+     text-anchor="middle"
+     id="text3">Open Eye</text>
+  <!-- ========================================== -->
+  <!-- THE MAXIMIZED WIDE EYE DIAGRAM STRUCTURE -->
+  <!-- ========================================== -->
+  <g
+     id="eye-diagram"
+     stroke="#1a202c"
+     stroke-width="2.5"
+     stroke-linejoin="round"
+     stroke-linecap="round">
+    <!-- 1. Top Ribbon Track -->
+    <path
+       d="M 30,45 Q 250,52 470,45 L 470,68 Q 250,75 30,68 Z"
+       fill="url(#wideEyeGrad)"
+       id="path3" />
+    <!-- 2. Bottom Ribbon Track -->
+    <path
+       d="M 30,255 Q 250,248 470,255 L 470,232 Q 250,225 30,232 Z"
+       fill="url(#wideEyeGrad)"
+       id="path4" />
+    <!-- 3. Left-to-Right Intersecting Strands (Adjusted for Maximum Inner Volume) -->
+    <!-- Falling Strand (Top-Left down to Bottom-Right) -->
+    <!-- The inner curve control points are pulled aggressively toward the corners to clear out the center -->
+    <path
+       d="M 30,68 C 90,68 180,245 250,245 C 320,245 410,68 470,68 L 470,45 C 400,45 300,215 250,215 C 200,215 100,45 30,45 Z"
+       fill="url(#wideEyeGrad)"
+       id="path5" />
+    <!-- Rising Strand (Bottom-Left up to Top-Right) -->
+    <path
+       d="M 30,232 C 90,232 180,55 250,55 C 320,55 410,232 470,232 L 470,255 C 400,255 300,85 250,85 C 200,85 100,255 30,255 Z"
+       fill="url(#wideEyeGrad)"
+       id="path6" />
+  </g>
+</svg>

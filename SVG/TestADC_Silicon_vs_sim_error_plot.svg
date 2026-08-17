@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 840 600"
+   width="100%"
+   height="100%"
+   version="1.1"
+   id="svg62"
+   sodipodi:docname="TestADC_Silicon_vs_sim_error_plot.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview62"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.345"
+     inkscape:cx="420.07435"
+     inkscape:cy="300"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g62" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .plot-bg { fill: #FFFFFF; }
+      .border-teal { fill: none; stroke: #007A78; stroke-width: 3; }
+      .grid-line { fill: none; stroke: #888888; stroke-width: 1.2; }
+      .axis-line { fill: none; stroke: #111111; stroke-width: 2.5; }
+      
+      /* Scaled Up  Bold Typography */
+      .title-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 25px; font-weight: 800; fill: #111111; text-anchor: middle; }
+      .label-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #111111; }
+      .axis-title { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 800; fill: #111111; text-anchor: middle; }
+      .legend-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111111; }
+      
+      /* Data Series Styling */
+      .die1-trace { fill: none; stroke: #1A3644; stroke-width: 3; stroke-linejoin: round; }
+      .die2-trace { fill: none; stroke: #2C4D5E; stroke-width: 3; stroke-linejoin: round; }
+      .die3-trace { fill: none; stroke: #3D6477; stroke-width: 3; stroke-linejoin: round; }
+      .die4-trace { fill: none; stroke: #204559; stroke-width: 3; stroke-linejoin: round; }
+      .die5-trace { fill: none; stroke: #122834; stroke-width: 3; stroke-linejoin: round; }
+      .sim-trace  { fill: none; stroke: #007A78; stroke-width: 3; stroke-dasharray: 7,5; stroke-linejoin: round; }
+      
+      /* Markers */
+      .m-die1 { fill: #1A3644; stroke: #1A3644; stroke-width: 1; }
+      .m-die2 { fill: #2C4D5E; stroke: #2C4D5E; stroke-width: 1; }
+      .m-die3 { fill: #3D6477; stroke: #3D6477; stroke-width: 1; }
+      .m-die4 { fill: #204559; stroke: #204559; stroke-width: 1; }
+      .m-die5 { fill: #122834; stroke: #122834; stroke-width: 1; }
+      .m-sim  { fill: #007A78; stroke: #007A78; stroke-width: 1; }
+      
+      .legend-box { fill: #FFFFFF; stroke: #111111; stroke-width: 2; }
+    </style>
+  </defs>
+  <!-- Outer Aesthetics Border Frame -->
+  <rect
+     x="5"
+     y="5"
+     width="830"
+     height="590"
+     class="border-teal"
+     id="rect1" />
+  <rect
+     x="95"
+     y="65"
+     width="715"
+     height="450"
+     class="plot-bg"
+     id="rect2" />
+  <!-- Plot Title -->
+  <text
+     x="420"
+     y="42"
+     class="title-text"
+     id="text2">Physical Silicon: Empirical Die Performance vs. Simulation</text>
+  <!-- ============================================================================== -->
+  <!-- GRID ENGINE & AXES                                                             -->
+  <!-- ============================================================================== -->
+  <line
+     x1="95"
+     y1="65"
+     x2="95"
+     y2="515"
+     class="axis-line"
+     id="line2" />
+  <line
+     x1="273.75"
+     y1="65"
+     x2="273.75"
+     y2="515"
+     class="grid-line"
+     id="line3" />
+  <line
+     x1="452.5"
+     y1="65"
+     x2="452.5"
+     y2="515"
+     class="grid-line"
+     id="line4" />
+  <line
+     x1="631.25"
+     y1="65"
+     x2="631.25"
+     y2="515"
+     class="grid-line"
+     id="line5" />
+  <line
+     x1="810"
+     y1="65"
+     x2="810"
+     y2="515"
+     class="axis-line"
+     id="line6" />
+  <line
+     x1="95"
+     y1="65"
+     x2="810"
+     y2="65"
+     class="axis-line"
+     id="line7" />
+  <line
+     x1="95"
+     y1="140"
+     x2="810"
+     y2="140"
+     class="grid-line"
+     id="line8" />
+  <line
+     x1="95"
+     y1="215"
+     x2="810"
+     y2="215"
+     class="grid-line"
+     id="line9" />
+  <line
+     x1="95"
+     y1="290"
+     x2="810"
+     y2="290"
+     class="grid-line"
+     id="line10" />
+  <line
+     x1="95"
+     y1="365"
+     x2="810"
+     y2="365"
+     class="axis-line"
+     stroke-width="2.5"
+     id="line11" />
+  <line
+     x1="95"
+     y1="440"
+     x2="810"
+     y2="440"
+     class="grid-line"
+     id="line12" />
+  <line
+     x1="95"
+     y1="515"
+     x2="810"
+     y2="515"
+     class="axis-line"
+     id="line13" />
+  <!-- X-Axis Ticks & Bold Labels (Increased Size) -->
+  <text
+     x="95"
+     y="545"
+     class="label-text"
+     text-anchor="middle"
+     id="text13">0.5</text>
+  <text
+     x="273.75"
+     y="545"
+     class="label-text"
+     text-anchor="middle"
+     id="text14">0.6</text>
+  <text
+     x="452.5"
+     y="545"
+     class="label-text"
+     text-anchor="middle"
+     id="text15">0.7</text>
+  <text
+     x="631.25"
+     y="545"
+     class="label-text"
+     text-anchor="middle"
+     id="text16">0.8</text>
+  <text
+     x="810"
+     y="545"
+     class="label-text"
+     text-anchor="middle"
+     id="text17">0.9</text>
+  <text
+     x="452.5"
+     y="575"
+     class="axis-title"
+     id="text18">Input Voltage (V)</text>
+  <!-- Y-Axis Ticks & Bold Labels (Increased Size + Adjusted Offset) -->
+  <text
+     x="83"
+     y="72"
+     class="label-text"
+     text-anchor="end"
+     id="text19">2</text>
+  <text
+     x="83"
+     y="147"
+     class="label-text"
+     text-anchor="end"
+     id="text20">1.5</text>
+  <text
+     x="83"
+     y="222"
+     class="label-text"
+     text-anchor="end"
+     id="text21">1</text>
+  <text
+     x="83"
+     y="297"
+     class="label-text"
+     text-anchor="end"
+     id="text22">0.5</text>
+  <text
+     x="83"
+     y="372"
+     class="label-text"
+     text-anchor="end"
+     id="text23">0</text>
+  <text
+     x="83"
+     y="447"
+     class="label-text"
+     text-anchor="end"
+     id="text24">-0.5</text>
+  <text
+     x="83"
+     y="522"
+     class="label-text"
+     text-anchor="end"
+     id="text25">-1</text>
+  <text
+     x="32"
+     y="290"
+     class="axis-title"
+     transform="rotate(-90,32,290)"
+     id="text26">Voltage Measurement Error (mV)</text>
+  <!-- ============================================================================== -->
+  <!-- DATA TRACES (Interpolated for new width offset)                                -->
+  <!-- ============================================================================== -->
+  <!-- Series 1: Error in Die 1 -->
+  <path
+     d="M 95 365 L 273.75 190 L 452.5 300 L 631.25 287 L 810 292"
+     class="die1-trace"
+     id="path26" />
+  <!-- Series 2: Error in Die 2 -->
+  <path
+     d="M 95 365 L 273.75 270 L 452.5 327 L 631.25 310 L 810 215"
+     class="die2-trace"
+     id="path27" />
+  <!-- Series 3: Error in Die 3 -->
+  <path
+     d="M 95 395 L 273.75 242 L 452.5 290 L 631.25 270 L 810 277"
+     class="die3-trace"
+     id="path28" />
+  <!-- Series 4: Error in Die 4 -->
+  <path
+     d="M 95 398 L 273.75 225 L 452.5 290 L 631.25 198 L 810 287"
+     class="die4-trace"
+     id="path29" />
+  <!-- Series 5: Error in Die 5 -->
+  <path
+     d="M 95 420 L 273.75 165 L 452.5 287 L 631.25 235 L 810 192"
+     class="die5-trace"
+     id="path30" />
+  <!-- Series 6: Error in Simulation -->
+  <path
+     d="M 95 340 L 273.75 210 L 452.5 290 L 631.25 260 L 810 215"
+     class="sim-trace"
+     id="path31" />
+  <!-- ============================================================================== -->
+  <!-- INDIVIDUAL MARKER LAYER GENERATION                                             -->
+  <!-- ============================================================================== -->
+  <!-- Die 1: Squares -->
+  <rect
+     x="91"
+     y="361"
+     width="8"
+     height="8"
+     class="m-die1"
+     id="rect31" />
+  <rect
+     x="269.75"
+     y="186"
+     width="8"
+     height="8"
+     class="m-die1"
+     id="rect32" />
+  <rect
+     x="448.5"
+     y="296"
+     width="8"
+     height="8"
+     class="m-die1"
+     id="rect33" />
+  <rect
+     x="627.25"
+     y="283"
+     width="8"
+     height="8"
+     class="m-die1"
+     id="rect34" />
+  <rect
+     x="806"
+     y="288"
+     width="8"
+     height="8"
+     class="m-die1"
+     id="rect35" />
+  <!-- Die 2: Circles -->
+  <circle
+     cx="95"
+     cy="365"
+     r="4.5"
+     class="m-die2"
+     id="circle35" />
+  <circle
+     cx="273.75"
+     cy="270"
+     r="4.5"
+     class="m-die2"
+     id="circle36" />
+  <circle
+     cx="452.5"
+     cy="327"
+     r="4.5"
+     class="m-die2"
+     id="circle37" />
+  <circle
+     cx="631.25"
+     cy="310"
+     r="4.5"
+     class="m-die2"
+     id="circle38" />
+  <circle
+     cx="810"
+     cy="215"
+     r="4.5"
+     class="m-die2"
+     id="circle39" />
+  <!-- Die 3: Triangles Up -->
+  <polygon
+     points="95,390 91,398 99,398"
+     class="m-die3"
+     id="polygon39" />
+  <polygon
+     points="273.75,237 269.75,245 277.75,245"
+     class="m-die3"
+     id="polygon40" />
+  <polygon
+     points="452.5,285 448.5,293 456.5,293"
+     class="m-die3"
+     id="polygon41" />
+  <polygon
+     points="631.25,265 627.25,273 635.25,273"
+     class="m-die3"
+     id="polygon42" />
+  <polygon
+     points="810,272 806,280 814,280"
+     class="m-die3"
+     id="polygon43" />
+  <!-- Die 4: Triangles Down -->
+  <polygon
+     points="95,403 91,395 99,395"
+     fill="#204559"
+     id="polygon44" />
+  <polygon
+     points="273.75,230 269.75,222 277.75,222"
+     fill="#204559"
+     id="polygon45" />
+  <polygon
+     points="452.5,295 448.5,287 456.5,287"
+     fill="#204559"
+     id="polygon46" />
+  <polygon
+     points="631.25,203 627.25,195 635.25,195"
+     fill="#204559"
+     id="polygon47" />
+  <polygon
+     points="810,292 806,284 814,284"
+     fill="#204559"
+     id="polygon48" />
+  <!-- Die 5: Stars -->
+  <path
+     d="M95,414 L95,426 M89,420 L101,420 M91,416 L99,424 M91,424 L99,416"
+     stroke="#122834"
+     stroke-width="2"
+     id="path48" />
+  <path
+     d="M273.75,159 L273.75,171 M267.75,165 L279.75,165 M269.75,161 L277.75,169 M269.75,169 L277.75,161"
+     stroke="#122834"
+     stroke-width="2"
+     id="path49" />
+  <path
+     d="M452.5,281 L452.5,293 M446.5,287 L458.5,287 M448.5,283 L456.5,291 M448.5,291 L456.5,283"
+     stroke="#122834"
+     stroke-width="2"
+     id="path50" />
+  <path
+     d="M631.25,229 L631.25,241 M625.25,235 L637.25,235 M627.25,231 L635.25,239 M627.25,239 L635.25,231"
+     stroke="#122834"
+     stroke-width="2"
+     id="path51" />
+  <path
+     d="M810,186 L810,198 M804,192 L816,192 M806,188 L814,196 M806,196 L814,188"
+     stroke="#122834"
+     stroke-width="2"
+     id="path52" />
+  <!-- Simulation: Diamonds -->
+  <polygon
+     points="95,340 99,345 95,350 91,345"
+     class="m-sim"
+     id="polygon52" />
+  <polygon
+     points="273.75,205 277.75,210 273.75,215 269.75,210"
+     class="m-sim"
+     id="polygon53" />
+  <polygon
+     points="452.5,285 456.5,290 452.5,295 448.5,290"
+     class="m-sim"
+     id="polygon54" />
+  <polygon
+     points="631.25,255 635.25,260 631.25,265 627.25,260"
+     class="m-sim"
+     id="polygon55" />
+  <polygon
+     points="810,210 814,215 810,220 806,215"
+     class="m-sim"
+     id="polygon56" />
+  <!-- ============================================================================== -->
+  <!-- LEGEND FRAME (Larger Box and Text Layout)                                      -->
+  <!-- ============================================================================== -->
+  <g
+     transform="translate(540, 310)"
+     id="g62">
+    <rect
+       x="0"
+       y="0"
+       width="255"
+       height="195"
+       class="legend-box"
+       id="rect56" />
+    <!-- Legend Item 1: Die 1 -->
+    <line
+       x1="15"
+       y1="22"
+       x2="45"
+       y2="22"
+       class="die1-trace"
+       id="line56" />
+    <rect
+       x="26"
+       y="18"
+       width="8"
+       height="8"
+       class="m-die1"
+       id="rect57" />
+    <text
+       x="55"
+       y="28"
+       class="legend-text"
+       id="text57">Error in Die1</text>
+    <!-- Legend Item 2: Die 2 -->
+    <line
+       x1="15"
+       y1="54"
+       x2="45"
+       y2="54"
+       class="die2-trace"
+       id="line57" />
+    <circle
+       cx="30"
+       cy="54"
+       r="4.5"
+       class="m-die2"
+       id="circle57" />
+    <text
+       x="55"
+       y="60"
+       class="legend-text"
+       id="text58">Error in Die2</text>
+    <!-- Legend Item 3: Die 3 -->
+    <line
+       x1="15"
+       y1="86"
+       x2="45"
+       y2="86"
+       class="die3-trace"
+       id="line58" />
+    <polygon
+       points="30,81 26,89 34,89"
+       class="m-die3"
+       id="polygon58" />
+    <text
+       x="55"
+       y="92"
+       class="legend-text"
+       id="text59">Error in Die3</text>
+    <!-- Legend Item 4: Die 4 -->
+    <line
+       x1="15"
+       y1="118"
+       x2="45"
+       y2="118"
+       class="die4-trace"
+       id="line59" />
+    <polygon
+       points="30,123 26,115 34,115"
+       fill="#204559"
+       id="polygon59" />
+    <text
+       x="55"
+       y="124"
+       class="legend-text"
+       id="text60">Error in Die4</text>
+    <!-- Legend Item 5: Die 5 -->
+    <line
+       x1="15"
+       y1="150"
+       x2="45"
+       y2="150"
+       class="die5-trace"
+       id="line60" />
+    <path
+       d="m 30,142 v 12 m -6,-4 h 12"
+       stroke="#122834"
+       stroke-width="2"
+       id="path60" />
+    <text
+       x="55"
+       y="156"
+       class="legend-text"
+       id="text61">Error in Die5</text>
+    <!-- Legend Item 6: Simulation -->
+    <line
+       x1="15"
+       y1="180"
+       x2="45"
+       y2="180"
+       class="sim-trace"
+       id="line61" />
+    <polygon
+       points="30,175 34,180 30,185 26,180"
+       class="m-sim"
+       id="polygon61" />
+    <text
+       x="55"
+       y="186"
+       class="legend-text"
+       id="text62">Error in Simulation</text>
+  </g>
+</svg>

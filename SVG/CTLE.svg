@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 780" width="100%" height="100%">
+  <!-- Background & Outer Border -->
+  <rect width="700" height="780" fill="#ffffff"/>
+  <rect x="15" y="15" width="670" height="750" fill="none" stroke="#4a7a96" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Typography & Component Defs -->
+  <defs>
+    <style>
+      .title-text { font-family: 'Arial', sans-serif; font-size: 28px; font-weight: bold; font-style: italic; fill: #111827; text-anchor: middle; }
+      .label-text { font-family: 'Arial', sans-serif; font-size: 15px; font-weight: bold; fill: #000000; }
+      .wire { stroke: #000000; stroke-width: 2; fill: none; stroke-linecap: round; }
+      .input-wire-p { stroke: #b47b2b; stroke-width: 2.5; fill: none; }
+      .output-wire { stroke: #1e4e79; stroke-width: 2.5; fill: none; }
+    </style>
+    
+    <!-- Ground Symbol -->
+    <g id="ground">
+      <line x1="0" y1="0" x2="0" y2="15" class="wire"/>
+      <polygon points="-12,15 12,15 0,27" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- VDD / Current Source Top Rail -->
+    <g id="vcc_rail">
+      <line x1="-15" y1="0" x2="15" y2="0" class="wire"/>
+      <line x1="0" y1="0" x2="0" y2="12" class="wire"/>
+    </g>
+
+    <!-- Ideal Current Source Circle -->
+    <g id="i_source">
+      <circle cx="0" cy="0" r="22" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+      <line x1="0" y1="-12" x2="0" y2="12" class="wire"/>
+      <polygon points="-5,5 5,5 0,13" fill="#000000"/>
+    </g>
+
+    <!-- PMOS Transistor (Left-facing Gate) -->
+    <g id="pmos_left">
+      <line x1="0" y1="-30" x2="0" y2="30" class="wire"/> <!-- Bulk/Channel -->
+      <line x1="-12" y1="-20" x2="-12" y2="20" class="wire"/> <!-- Gate Bar -->
+      <line x1="-30" y1="0" x2="-20" y2="0" class="wire"/> <!-- Gate connection -->
+      <circle cx="-16" cy="0" r="4" fill="#ffffff" stroke="#000000" stroke-width="1.8"/> <!-- Bubble -->
+      <line x1="0" y1="-20" x2="25" y2="-20" class="wire"/> <!-- Source arm -->
+      <line x1="0" y1="20" x2="25" y2="20" class="wire"/> <!-- Drain arm -->
+    </g>
+
+    <!-- PMOS Transistor (Right-facing Gate) -->
+    <g id="pmos_right">
+      <line x1="0" y1="-30" x2="0" y2="30" class="wire"/>
+      <line x1="12" y1="-20" x2="12" y2="20" class="wire"/>
+      <line x1="30" y1="0" x2="20" y2="0" class="wire"/>
+      <circle cx="16" cy="0" r="4" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+      <line x1="0" y1="-20" x2="-25" y2="-20" class="wire"/>
+      <line x1="0" y1="20" x2="-25" y2="20" class="wire"/>
+    </g>
+
+    <!-- Capacitor (Horizontal) -->
+    <g id="cap_h">
+      <line x1="-25" y1="0" x2="-6" y2="0" class="wire"/>
+      <line x1="25" y1="0" x2="6" y2="0" class="wire"/>
+      <line x1="-6" y1="-18" x2="-6" y2="18" class="wire"/>
+      <line x1="6" y1="-18" x2="6" y2="18" class="wire"/>
+    </g>
+
+    <!-- Resistor (Horizontal) -->
+    <g id="res_h">
+      <path d="M -35,0 L -20,0 L -15,-8 L -7,8 L 1,-8 L 9,8 L 15,-8 L 20,0 L 35,0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Resistor (Vertical) -->
+    <g id="res_v">
+      <path d="M 0,-35 L 0,-20 L -8,-15 L 8,-7 L -8,1 L 8,9 L -8,15 L 0,20 L 0,35" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Node Dot -->
+    <circle id="dot" cx="0" cy="0" r="5" fill="#000000"/>
+    <circle id="dot_blue" cx="0" cy="0" r="5" fill="#1e4e79"/>
+  </defs>
+
+  <!-- Title -->
+  <text x="350" y="60" class="title-text">CTLE</text>
+
+  <!-- ========================================== -->
+  <!-- SUPPLY VOLTAGES & CURRENT SOURCES -->
+  <!-- ========================================== -->
+  <!-- Column 1 -->
+  <use href="#vcc_rail" x="130" y="170"/>
+  <text x="185" y="155" class="label-text" text-anchor="end">1.2V</text>
+  <use href="#i_source" x="130" y="230"/>
+  <text x="150" y="215" class="label-text">I<tspan font-size="11" dy="4">CTLE</tspan><tspan font-size="15" dy="-4">/2</tspan></text>
+
+  <!-- Column 2 -->
+  <use href="#vcc_rail" x="290" y="170"/>
+  <use href="#i_source" x="290" y="230"/>
+  <text x="310" y="215" class="label-text">I<tspan font-size="11" dy="4">CTLE</tspan><tspan font-size="15" dy="-4">/2</tspan></text>
+
+  <!-- Column 3 -->
+  <use href="#vcc_rail" x="420" y="170"/>
+  <text x="475" y="155" class="label-text" text-anchor="end">1.2V</text>
+  <use href="#i_source" x="420" y="230"/>
+  <text x="440" y="215" class="label-text">I<tspan font-size="11" dy="4">XC</tspan><tspan font-size="15" dy="-4">/2</tspan></text>
+
+  <!-- Column 4 -->
+  <use href="#vcc_rail" x="580" y="170"/>
+  <use href="#i_source" x="580" y="230"/>
+  <text x="600" y="215" class="label-text">I<tspan font-size="11" dy="4">XC</tspan><tspan font-size="15" dy="-4">/2</tspan></text>
+
+
+  <!-- ========================================== -->
+  <!-- MAIN TRANSIENT / HIGHLIGHTED WIRES -->
+  <!-- ========================================== -->
+  <!-- Left Bias Highlight (Gold Wire Input) -->
+  <line x1="20" y1="315" x2="130" y2="315" class="input-wire-p"/>
+  <use href="#dot" x="130" y="315" fill="#b47b2b"/>
+  
+  <!-- Right Output Highlight (Blue Wire Output) -->
+  <line x1="580" y1="315" x2="680" y2="315" class="output-wire"/>
+  <use href="#dot_blue" x="580" y="315"/>
+
+
+  <!-- ========================================== -->
+  <!-- TOP INTEGRATED NETWORKS & TRANSISTORS -->
+  <!-- ========================================== -->
+  <!-- Left Pair (Source Degeneration Block) -->
+  <line x1="130" y1="252" x2="130" y2="295" class="wire"/>
+  <line x1="290" y1="252" x2="290" y2="295" class="wire"/>
+  <line x1="130" y1="295" x2="290" y2="295" class="wire"/>
+  <use href="#dot" x="130" y="295"/>
+  <use href="#dot" x="290" y="295"/>
+
+  <!-- Degeneration Components: Rs and Cs -->
+  <line x1="130" y1="345" x2="165" y2="345" class="wire"/>
+  <use href="#res_h" x="200" y="345"/>
+  <text x="200" y="380" class="label-text" text-anchor="middle">R<tspan font-size="11" dy="4">s</tspan></text>
+  
+  <line x1="235" y1="345" x2="245" y2="345" class="wire"/>
+  <use href="#cap_h" x="270" y="345"/>
+  <text x="270" y="380" class="label-text" text-anchor="middle">C<tspan font-size="11" dy="4">s</tspan></text>
+  <line x1="295" y1="345" x2="290" y2="345" class="wire"/>
+
+  <use href="#dot" x="130" y="345"/>
+  <use href="#dot" x="290" y="345"/>
+
+  <!-- First Diff-Pair PMOS Transistors -->
+  <use href="#pmos_left" x="130" y="365"/>
+  <use href="#pmos_right" x="290" y="365"/>
+
+  <!-- Input Feeds -->
+  <line x1="30" y1="365" x2="100" y2="365" class="wire"/>
+  <text x="35" y="355" class="label-text">INP</text>
+  
+  <!-- INN wrapping underneath -->
+  <line x1="30" y1="395" x2="345" y2="395" class="wire"/>
+  <line x1="345" y1="395" x2="345" y2="365" class="wire"/>
+  <line x1="345" y1="365" x2="320" y2="365" class="wire"/>
+  <text x="35" y="387" class="label-text">INN</text>
+
+  <!-- ========================================== -->
+  <!-- CROSS-COUPLED NEUTRALIZATION PAIR (Nc) -->
+  <!-- ========================================== -->
+  <line x1="420" y1="252" x2="420" y2="345" class="wire"/>
+  <line x1="580" y1="252" x2="580" y2="345" class="wire"/>
+  
+  <use href="#dot" x="420" y="345"/>
+  <use href="#dot" x="580" y="345"/>
+
+  <!-- Top Neutralization Cap Cross-bar -->
+  <line x1="420" y1="345" x2="475" y2="345" class="wire"/>
+  <use href="#cap_h" x="500" y="345"/>
+  <text x="500" y="375" class="label-text" text-anchor="middle">N<tspan font-size="11" dy="4">c</tspan></text>
+  <line x1="525" y1="345" x2="580" y2="345" class="wire"/>
+
+  <!-- Middle Cross-Coupled PMOS Transistors -->
+  <use href="#pmos_left" x="420" y="405"/>
+  <use href="#pmos_right" x="580" y="405"/>
+
+  <!-- Cross-Coupling Interconnects -->
+  <use href="#dot" x="420" y="425"/>
+  <use href="#dot" x="580" y="425"/>
+  
+  <!-- Diagonal 1 -->
+  <line x1="420" y1="425" x2="475" y2="400" class="wire"/>
+  <line x1="475" y1="400" x2="520" y2="400" class="wire"/>
+  <line x1="520" y1="400" x2="550" y2="405" class="wire"/>
+  
+  <!-- Diagonal 2 -->
+  <line x1="580" y1="425" x2="525" y2="412" class="wire"/>
+  <line x1="525" y1="412" x2="475" y2="412" class="wire"/>
+  <line x1="475" y1="412" x2="450" y2="405" class="wire"/>
+
+
+  <!-- ========================================== -->
+  <!-- OUTPUT BUS & LOWER NEUTRALIZATION CAP -->
+  <!-- ========================================== -->
+  <!-- OUTP Bus Line (Top Horizontal Output) -->
+  <line x1="290" y1="440" x2="680" y2="440" class="wire"/>
+  <use href="#dot" x="290" y="440"/>
+  <use href="#dot" x="420" y="440"/>
+  <use href="#dot" x="580" y="440"/>
+  <text x="635" y="430" class="label-text">OUTP</text>
+
+  <!-- OUTN Bus Line (Bottom Horizontal Output) -->
+  <line x1="130" y1="465" x2="680" y2="465" class="wire"/>
+  <use href="#dot" x="130" y="465"/>
+  <use href="#dot" x="580" y="465"/>
+  <text x="635" y="490" class="label-text">OUTN</text>
+
+  <!-- Bottom Neutralization Cap (Nc) -->
+  <use href="#cap_h" x="500" y="465" fill="#ffffff"/>
+  <text x="500" y="505" class="label-text" text-anchor="middle">N<tspan font-size="11" dy="4">c</tspan></text>
+
+
+  <!-- ========================================== -->
+  <!-- LOAD RESISTORS & LOWER GROUND CONNECTIONS -->
+  <!-- ========================================== -->
+  <!-- Left Side Load -->
+  <line x1="130" y1="465" x2="130" y2="615" class="wire"/>
+  <use href="#res_v" x="130" y="650"/>
+  <use href="#ground" x="130" y="685"/>
+
+  <!-- Right Side Load -->
+  <line x1="290" y1="440" x2="290" y2="615" class="wire"/>
+  <use href="#res_v" x="290" y="650"/>
+  <use href="#ground" x="290" y="685"/>
+
+  <!-- Load Label -->
+  <text x="210" y="655" class="label-text" text-anchor="middle">CTLE<tspan font-size="11" dy="4">RL</tspan></text>
+
+</svg>

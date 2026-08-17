@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 334.02393 757.64648"
+   width="334.02393"
+   height="757.64648"
+   version="1.1"
+   id="svg9"
+   sodipodi:docname="Channel+CTLE_response.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview9"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.4631671"
+     inkscape:cx="68.344894"
+     inkscape:cy="614.76232"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg9" />
+  <!-- Background Color -->
+  <!-- Global Design System Styling -->
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .title-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 22px; font-weight: bold; fill: #111827; }
+      .body-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 500; }
+      .axis-line { stroke: #1f2937; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+      .dashed-guide { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 4 4; fill: none; }
+      
+      .curve-channel { stroke: #c0392b; stroke-width: 3.5; fill: none; stroke-linecap: round; }
+      .curve-ctle { stroke: #1f77b4; stroke-width: 3.5; fill: none; stroke-linecap: round; }
+      .curve-cascade { stroke: #27ae60; stroke-width: 3.5; fill: none; stroke-linecap: round; }
+    </style>
+  </defs>
+  <!-- ========================================== -->
+  <!-- PLOT 1: CHANNEL RESPONSE -->
+  <!-- ========================================== -->
+  <g
+     id="channel-response"
+     transform="translate(1.75,-13.983398)">
+    <!-- Title -->
+    <text
+       x="0"
+       y="30"
+       class="title-text"
+       id="text1">Channel Response</text>
+    <!-- Plot Axes -->
+    <path
+       d="M 0,60 V 220 H 320"
+       class="axis-line"
+       id="path1" />
+    <!-- Response Curve (Low-pass behavior) -->
+    <!-- Starts horizontal at top, then smooth rolloff down to the bottom axis -->
+    <path
+       d="m 0,70 c 66.666667,3.333333 133.33333,30 200,80 66.66667,50 68.72917,59.15177 80,70"
+       class="curve-channel"
+       id="path2"
+       sodipodi:nodetypes="csc" />
+    <!-- Text Labels -->
+    <text
+       x="190"
+       y="120"
+       class="body-text"
+       fill="#c0392b"
+       id="text2">Low-pass</text>
+    <text
+       x="190"
+       y="140"
+       class="body-text"
+       fill="#c0392b"
+       id="text3">filter</text>
+  </g>
+  <!-- ========================================== -->
+  <!-- PLOT 2: CTLE RESPONSE -->
+  <!-- ========================================== -->
+  <g
+     id="ctle-response"
+     transform="translate(1.75,236.0166)">
+    <!-- Title -->
+    <text
+       x="0"
+       y="30"
+       class="title-text"
+       id="text4">CTLE Response</text>
+    <!-- Plot Axes -->
+    <path
+       d="M 0,60 V 220 H 320"
+       class="axis-line"
+       id="path4" />
+    <!-- Response Curve (High-pass boost behavior) -->
+    <!-- Linearly ramps up from origin, then rounds off into a high-frequency pole plateau -->
+    <path
+       d="M 0,220 C 100,146.66667 180,98.333333 240,75 300,51.666667 277.35617,60.972109 310.5004,49.275645"
+       class="curve-ctle"
+       id="path5"
+       sodipodi:nodetypes="csc" />
+    <!-- Text Labels -->
+    <text
+       x="190"
+       y="135"
+       class="body-text"
+       fill="#1f77b4"
+       id="text5">High-pass</text>
+    <text
+       x="190"
+       y="155"
+       class="body-text"
+       fill="#1f77b4"
+       id="text6">boost</text>
+  </g>
+  <!-- ========================================== -->
+  <!-- PLOT 3: CASCADE RESPONSE (TOTAL) -->
+  <!-- ========================================== -->
+  <g
+     id="cascade-response"
+     transform="translate(1.75,486.0166)">
+    <!-- Title -->
+    <text
+       x="0"
+       y="30"
+       class="title-text"
+       id="text7">Cascade Response (Total)</text>
+    <!-- Plot Axes -->
+    <path
+       d="M 0,60 V 220 H 320"
+       class="axis-line"
+       id="path7" />
+    <!-- Horizontal & Vertical Reference Guides -->
+    <line
+       x1="0"
+       y1="110"
+       x2="50"
+       y2="110"
+       class="dashed-guide"
+       id="line7" />
+    <line
+       x1="277"
+       y1="60"
+       x2="277"
+       y2="220"
+       class="dashed-guide"
+       id="line8" />
+    <!-- Response Curve (Equalized overall flat band) -->
+    <!-- Sharp rise at lowest frequencies, flat baseline over operating zone -->
+    <path
+       d="M 0,220 Q 20,115 55,110 h 265"
+       class="curve-cascade"
+       id="path8" />
+    <!-- Target Sampling Indicator Dot at Nyquist Zone -->
+    <circle
+       cx="277"
+       cy="110"
+       r="6"
+       fill="#27ae60"
+       id="circle8" />
+    <!-- X-Axis Labels -->
+    <text
+       x="277"
+       y="245"
+       class="title-text"
+       font-size="18px"
+       text-anchor="middle"
+       id="text8">Nyquist</text>
+    <text
+       x="277"
+       y="267"
+       class="title-text"
+       font-size="18px"
+       text-anchor="middle"
+       id="text9">Frequency</text>
+  </g>
+</svg>

@@ -1,0 +1,1459 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="CTLE_sch.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="2"
+     inkscape:cx="499.5"
+     inkscape:cy="551.75"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <symbol
+       id="circuitikz_1mm_grid.svg:mos4">
+      <title
+         id="title487">mos: pmos analog</title>
+      <g
+         id="g491">
+        <path
+           d="m 48.51311,210.97907 -5e-6,2.97872 h -3.674962"
+           fill="none"
+           id="path487"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           d="m 44.838143,218.00035 h 3.674962 v 2.97872"
+           fill="none"
+           id="path488"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           id="path489"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none"
+           d="m 43.956183,213.82546 v 4.30722 m 0.88196,-5.04111 v 5.775" />
+        <path
+           d="m 46.513108,213.96843 v 0.6757 l -1.560815,-0.6757 1.560815,-0.6757 z"
+           stroke="none"
+           id="path490"
+           style="stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="M 43.956183,215.97907 H 41.513105"
+           fill="none"
+           id="path491"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      </g>
+      <g
+         transform="translate(-168.13716,278.92075)"
+         id="g492">
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text491"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan491">M</tspan></text>
+        <text
+           x="221.06665"
+           y="-61.473885"
+           style="font-size:2.46944px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text492"><tspan
+             x="221.06665"
+             y="-61.473885"
+             style="font-size:2.46944px;font-family:'Latin Modern Roman';stroke-width:0.264583"
+             id="tspan492">1</tspan></text>
+      </g>
+      <title
+         id="title70">mos: pmos analog</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:current2">
+      <title
+         id="title369">current: alternative</title>
+      <g
+         id="g234">
+        <path
+           d="m -187.48689,198.96842 v -6.84998 m 0,-6.30003 v -6.84998"
+           fill="none"
+           id="path217"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="m -190.6369,188.96843 c 0,1.73972 1.41029,3.15001 3.15001,3.15001 1.73973,0 3.15002,-1.41029 3.15002,-3.15001 0,-1.73973 -1.41029,-3.15002 -3.15002,-3.15002 -1.73972,0 -3.15001,1.41029 -3.15001,3.15002 z m 3.15001,0"
+           fill="none"
+           id="path218"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,191.17342 v -4.41"
+           fill="none"
+           id="path219"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,188.00591 h 0.69999 l -0.69999,-1.48748 -0.69999,1.48748 z"
+           id="path221"
+           style="fill:#000000;stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+      </g>
+      <g
+         id="g235">
+        <text
+           class="f0"
+           x="-193.16901"
+           y="189.72504"
+           id="text222"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10"><tspan
+             style="font-size:3.52778px;text-align:end;text-anchor:end"
+             id="tspan221">I</tspan></text>
+        <text
+           class="f1"
+           x="-193.09666"
+           y="190.25221"
+           id="text223"
+           style="font-size:2.46944px;font-family:'Latin Modern Roman';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10">1</text>
+      </g>
+      <title
+         id="title560">current: alternative</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:current1">
+      <title
+         id="title368">current</title>
+      <g
+         id="g237">
+        <text
+           class="f0"
+           x="-208.16841"
+           y="189.72504"
+           id="text13-9"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10"><tspan
+             style="font-size:3.52778px;text-align:end;text-anchor:end"
+             id="tspan207">I</tspan></text>
+        <text
+           class="f1"
+           x="-208.09607"
+           y="190.25221"
+           id="text14-4"
+           style="font-size:2.46944px;font-family:'Latin Modern Roman';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10">1</text>
+      </g>
+      <g
+         id="g232">
+        <path
+           d="m -202.48689,198.96842 v -6.84998 m 0,-6.30003 v -6.84998"
+           fill="none"
+           id="path2-06"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="m -205.6369,188.96843 c 0,1.73972 1.41029,3.15001 3.15001,3.15001 1.73973,0 3.15002,-1.41029 3.15002,-3.15001 0,-1.73973 -1.41029,-3.15002 -3.15002,-3.15002 -1.73972,0 -3.15001,1.41029 -3.15001,3.15002 z m 3.15001,0"
+           fill="none"
+           id="path3-56"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <g
+           id="use216-6"
+           transform="rotate(-90,198.14717,406.93403)">
+          <title
+             id="title223">arrow</title>
+          <path
+             d="m 413.73051,6.299974 h 4.36767"
+             fill="none"
+             style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+             id="path223"
+             sodipodi:nodetypes="cc" />
+          <g
+             transform="matrix(0.3514598,0,0,-0.3514598,418.36284,6.299976)"
+             stroke-linecap="round"
+             style="stroke:#000000;stroke-width:0.753;stroke-miterlimit:10"
+             id="g225">
+            <g
+               stroke-linejoin="round"
+               id="g224">
+              <path
+                 d="M -4.93753,1.75745 C -4.03546,0.70296 -2.0253,0.20503 0,0 -2.0253,-0.20503 -4.03546,-0.70296 -4.93753,-1.75745"
+                 fill="none"
+                 id="path224" />
+            </g>
+          </g>
+          <title
+             id="title227">arrow</title>
+        </g>
+      </g>
+      <title
+         id="title559">current</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:capacitor4">
+      <title
+         id="title69">capacior: large</title>
+      <g
+         id="g70">
+        <path
+           d="m 8.3628218,66.299967 v -8.950019 m 0,-2.099954 v -8.950019"
+           fill="none"
+           id="path69"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="M 5.2128071,57.349948 H 11.512836 M 5.2128071,55.249994 h 6.3000289"
+           fill="none"
+           id="path70"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+      </g>
+      <g
+         id="g71">
+        <text
+           class="f0"
+           x="2.6152604"
+           y="57.056583"
+           id="text70"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke:none;stroke-width:0.265642;stroke-miterlimit:10">C</text>
+        <text
+           class="f1"
+           x="2.7536387"
+           y="57.583771"
+           id="text71"
+           style="font-size:2.46944px;font-family:'Latin Modern Roman';stroke:none;stroke-width:0.265642;stroke-miterlimit:10">1</text>
+      </g>
+      <title
+         id="title53">capacior: large</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:capacitor1"
+       style="stroke-width:1.33342">
+      <g
+         transform="matrix(0.7498994,0,0,0.75,12.241833,7.243453)"
+         id="g49">
+        <title
+           id="title9">capacior: small</title>
+        <g
+           fill="none"
+           style="stroke-width:1.33342"
+           id="g10">
+          <path
+             d="m 8.3628218,66.299967 v -8.950019 m 0,-2.099954 v -8.950019"
+             style="stroke:#000000;stroke-width:0.352889;stroke-miterlimit:10"
+             id="path9" />
+          <path
+             d="M 5.2128071,57.349948 H 11.512836 M 5.2128071,55.249994 h 6.3000289"
+             style="stroke:#000000;stroke-width:0.352801;stroke-miterlimit:10"
+             id="path10" />
+        </g>
+        <g
+           style="stroke-width:1.33342"
+           id="g11">
+          <text
+             class="f0"
+             x="2.6152604"
+             y="57.056583"
+             style="font-size:4.70402px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.354213;stroke-miterlimit:10"
+             id="text10-0">C</text>
+          <text
+             class="f1"
+             x="2.7536387"
+             y="57.583771"
+             style="font-size:3.29281px;font-family:'Latin Modern Roman';stroke-width:0.354213;stroke-miterlimit:10"
+             id="text11">1</text>
+        </g>
+      </g>
+      <title
+         id="title47">capacior: small</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:resistor1"
+       style="stroke-width:1.33342">
+      <g
+         transform="matrix(0.7498994,0,0,0.75,11.241833,3.6209769)"
+         id="g42">
+        <title
+           id="title1-3">resistor: small</title>
+        <g
+           fill="none"
+           style="stroke-width:1.33342"
+           id="g2">
+          <path
+             d="m 8.3628218,36.299968 v -5.650517 m 0,-8.689538 v -5.659937"
+             style="stroke:#000000;stroke-width:0.352889;stroke-miterlimit:10"
+             id="path1-67" />
+          <path
+             d="M 8.3628218,30.764617 6.787818,29.777914 9.9378256,28.333815 6.787818,26.88972 9.9378256,25.445624 6.787818,24.001525 9.9378256,22.557426 8.3628218,21.835376"
+             style="stroke:#000000;stroke-width:0.352801;stroke-linejoin:bevel;stroke-miterlimit:10"
+             id="path2-5" />
+        </g>
+        <g
+           style="stroke-width:1.33342"
+           id="g3">
+          <text
+             class="f0"
+             x="4.3319635"
+             y="27.056585"
+             style="font-size:4.70402px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.354213;stroke-miterlimit:10"
+             id="text2-3">R</text>
+          <text
+             class="f1"
+             x="4.4861627"
+             y="27.583771"
+             style="font-size:3.29281px;font-family:'Latin Modern Roman';stroke-width:0.354213;stroke-miterlimit:10"
+             id="text3-5">1</text>
+        </g>
+      </g>
+      <title
+         id="title42">resistor: small</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:ground1"><path
+   d="M 8.36282,0.40001863"
+   fill="none"
+   style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+   id="path419" />
+<path
+   d="M 8.36282,0.40001863 V 4.4429286"
+   fill="none"
+   style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+   id="path420" />
+<path
+   id="path421"
+   style="stroke:#000000;stroke-width:0.246944;stroke-miterlimit:10;stroke-dasharray:none"
+   d="m 6.26281,4.4429286 h 4.20002 M 6.96285,5.3714523 H 9.76279 M 7.48783,6.2999759 h 1.74998" />
+     <title
+   id="title421">ground</title>
+</symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:annotation9">
+      <title
+         id="title12">vdd</title>
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.705556;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000;stop-opacity:1"
+         d="m 432.5131,28.968435 h 10.00001"
+         id="path1" />
+      <path
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+         d="m 437.51309,28.968435 v 1.999999"
+         id="path2" />
+      <g
+         id="use215-5"
+         transform="translate(229.75797,87.661945)">
+        <title
+           id="title2">label2</title>
+        <text
+           x="215.75513"
+           y="-57.746479"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text3"><tspan
+             x="215.75513"
+             y="-57.746479"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan2">V</tspan></text>
+        <text
+           x="215.88588"
+           y="-57.231068"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text4"><tspan
+             x="215.88588"
+             y="-57.231068"
+             style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+             id="tspan3">DD</tspan></text>
+        <title
+           id="title4">label2</title>
+      </g>
+      <title
+         id="title14">vdd</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:node2">
+      <title
+         id="title61">node net</title>
+      <path
+         d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path778"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <title
+         id="title144">node net</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:node1">
+      <title
+         id="title60">node port</title>
+      <path
+         d="M 38.362832,3.299976 H 40.3628"
+         fill="none"
+         id="path783"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path784"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g786"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title143">node port</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:text2">
+      <title
+         id="title140">label2</title>
+      <text
+         x="215.75513"
+         y="-57.746479"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text791"><tspan
+           x="215.75513"
+           y="-57.746479"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan791">V</tspan></text>
+      <text
+         x="215.88588"
+         y="-57.231068"
+         style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text792"><tspan
+           x="215.88588"
+           y="-57.231068"
+           dx="0"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+           id="tspan792">in</tspan></text>
+      <title
+         id="title215">label2</title>
+    </symbol>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="use1"
+       transform="translate(36.480759,-84.027434)">
+      <title
+         id="title6">mos: pmos analog</title>
+      <g
+         id="g12">
+        <path
+           d="m 48.51311,210.97907 -5e-6,2.97872 h -3.674962"
+           fill="none"
+           id="path6"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           d="m 44.838143,218.00035 h 3.674962 l 0,10.15878"
+           fill="none"
+           id="path7"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           id="path8"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none"
+           d="m 43.956183,213.82546 v 4.30722 m 0.88196,-5.04111 v 5.775" />
+        <path
+           d="m 46.513108,213.96843 v 0.6757 l -1.560815,-0.6757 1.560815,-0.6757 z"
+           stroke="none"
+           id="path11"
+           style="stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="M 43.956183,215.97907 H 41.513105"
+           fill="none"
+           id="path12"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      </g>
+      <g
+         transform="translate(-168.13716,278.92075)"
+         id="g13">
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text12"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan12">M</tspan></text>
+        <text
+           x="221.06665"
+           y="-61.473885"
+           style="font-size:2.46944px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text13"><tspan
+             x="221.06665"
+             y="-61.473885"
+             style="font-size:2.46944px;font-family:'Latin Modern Roman';stroke-width:0.264583"
+             id="tspan13">1</tspan></text>
+      </g>
+      <title
+         id="title13">mos: pmos analog</title>
+    </g>
+    <g
+       id="use2"
+       transform="matrix(-1,0,0,1,168.53895,-84.027434)">
+      <title
+         id="title15">mos: pmos analog</title>
+      <g
+         id="g19">
+        <path
+           d="m 48.51311,210.97907 -5e-6,2.97872 h -3.674962"
+           fill="none"
+           id="path15"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           d="m 44.838143,218.00035 h 3.674962 l 0,10.23082"
+           fill="none"
+           id="path16"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           id="path17"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none"
+           d="m 43.956183,213.82546 v 4.30722 m 0.88196,-5.04111 v 5.775" />
+        <path
+           d="m 46.513108,213.96843 v 0.6757 l -1.560815,-0.6757 1.560815,-0.6757 z"
+           stroke="none"
+           id="path18"
+           style="stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="M 43.956183,215.97907 H 41.513105"
+           fill="none"
+           id="path19"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      </g>
+      <g
+         transform="matrix(-1,0,0,1,272.4546,278.92075)"
+         id="g20">
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text19"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan19">M</tspan></text>
+        <text
+           x="221.06665"
+           y="-61.473885"
+           style="font-size:2.46944px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text20"><tspan
+             x="221.06665"
+             y="-61.473885"
+             style="font-size:2.46944px;font-family:'Latin Modern Roman';stroke-width:0.264583"
+             id="tspan20">2</tspan></text>
+      </g>
+      <title
+         id="title20">mos: pmos analog</title>
+    </g>
+    <g
+       id="use1-4"
+       transform="matrix(1,0,0,-1,272.51187,298.99766)">
+      <title
+         id="title21">current: alternative</title>
+      <g
+         id="g24">
+        <path
+           d="m -187.48689,202.91865 0,-10.80021 m 0,-6.30003 v -6.84998"
+           fill="none"
+           id="path21"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="cccc" />
+        <path
+           d="m -190.6369,188.96843 c 0,1.73972 1.41029,3.15001 3.15001,3.15001 1.73973,0 3.15002,-1.41029 3.15002,-3.15001 0,-1.73973 -1.41029,-3.15002 -3.15002,-3.15002 -1.73972,0 -3.15001,1.41029 -3.15001,3.15002 z m 3.15001,0"
+           fill="none"
+           id="path22"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,191.17342 v -4.41"
+           fill="none"
+           id="path23"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,188.00591 h 0.69999 l -0.69999,-1.48748 -0.69999,1.48748 z"
+           id="path24"
+           style="fill:#000000;stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+      </g>
+      <g
+         id="g25"
+         transform="matrix(1,0,0,-1,-5.0270833,378.60299)">
+        <text
+           class="f0"
+           x="-193.16901"
+           y="189.72504"
+           id="text24"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10"><tspan
+             style="font-size:3.52778px;text-align:end;text-anchor:end"
+             id="tspan24">I</tspan></text>
+        <text
+           class="f1"
+           x="-193.09666"
+           y="190.25221"
+           id="text25"
+           style="font-size:2.46944px;font-family:'Latin Modern Roman';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10">ctle/2</text>
+      </g>
+      <title
+         id="title25">current: alternative</title>
+      <g
+         id="g115"
+         transform="matrix(1,0,0,-1,30.030208,378.60299)">
+        <text
+           class="f0"
+           x="-193.16901"
+           y="189.72504"
+           id="text114"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10"><tspan
+             style="font-size:3.52778px;text-align:end;text-anchor:end"
+             id="tspan113">I</tspan></text>
+        <text
+           class="f1"
+           x="-193.09666"
+           y="190.25221"
+           id="text115"
+           style="font-size:2.46944px;font-family:'Latin Modern Roman';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10">ctle/2</text>
+      </g>
+    </g>
+    <g
+       id="use3"
+       transform="matrix(1,0,0,-1,307.51388,298.94856)">
+      <title
+         id="title26">current: alternative</title>
+      <g
+         id="g29">
+        <path
+           d="m -187.48689,201.06547 v -8.94703 m 0,-6.30003 0,-13.94599"
+           fill="none"
+           id="path26"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="cccc" />
+        <path
+           d="m -190.6369,188.96843 c 0,1.73972 1.41029,3.15001 3.15001,3.15001 1.73973,0 3.15002,-1.41029 3.15002,-3.15001 0,-1.73973 -1.41029,-3.15002 -3.15002,-3.15002 -1.73972,0 -3.15001,1.41029 -3.15001,3.15002 z m 3.15001,0"
+           fill="none"
+           id="path27"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,191.17342 v -4.41"
+           fill="none"
+           id="path28"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,188.00591 h 0.69999 l -0.69999,-1.48748 -0.69999,1.48748 z"
+           id="path29"
+           style="fill:#000000;stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+      </g>
+      <title
+         id="title30">current: alternative</title>
+    </g>
+    <g
+       id="use1-1"
+       transform="rotate(90,14.211101,111.6608)">
+      <g
+         transform="matrix(0.7498994,0,0,0.75,11.241833,3.6209769)"
+         id="g34">
+        <title
+           id="title31">resistor: small</title>
+        <g
+           fill="none"
+           style="stroke-width:1.33342"
+           id="g32">
+          <path
+             d="m 8.3628218,36.299968 v -5.650517 m 0,-8.689538 v -5.659937"
+             style="stroke:#000000;stroke-width:0.352889;stroke-miterlimit:10"
+             id="path31" />
+          <path
+             d="M 8.3628218,30.764617 6.787818,29.777914 9.9378256,28.333815 6.787818,26.88972 9.9378256,25.445624 6.787818,24.001525 9.9378256,22.557426 8.3628218,21.835376"
+             style="stroke:#000000;stroke-width:0.352801;stroke-linejoin:bevel;stroke-miterlimit:10"
+             id="path32" />
+        </g>
+        <g
+           style="stroke-width:1.33342"
+           id="g33"
+           transform="matrix(0,-0.99986587,1.0001342,0,-21.738776,29.484434)">
+          <text
+             class="f0"
+             x="4.3319635"
+             y="27.056585"
+             style="font-size:4.70402px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.354213;stroke-miterlimit:10"
+             id="text32">R</text>
+          <text
+             class="f1"
+             x="4.4861627"
+             y="27.583771"
+             style="font-size:3.29281px;font-family:'Latin Modern Roman';stroke-width:0.354213;stroke-miterlimit:10"
+             id="text33">s</text>
+        </g>
+      </g>
+      <title
+         id="title34">resistor: small</title>
+    </g>
+    <g
+       id="use1-42"
+       transform="rotate(-90,95.866671,42.776631)">
+      <g
+         transform="matrix(0.7498994,0,0,0.75,12.241833,7.243453)"
+         id="g38">
+        <title
+           id="title35">capacior: small</title>
+        <g
+           fill="none"
+           style="stroke-width:1.33342"
+           id="g36">
+          <path
+             d="m 8.3628218,66.299967 v -8.950019 m 0,-2.099954 v -8.950019"
+             style="stroke:#000000;stroke-width:0.352889;stroke-miterlimit:10"
+             id="path35" />
+          <path
+             d="M 5.2128071,57.349948 H 11.512836 M 5.2128071,55.249994 h 6.3000289"
+             style="stroke:#000000;stroke-width:0.352801;stroke-miterlimit:10"
+             id="path36" />
+        </g>
+        <g
+           style="stroke-width:1.33342"
+           id="g37"
+           transform="matrix(0,0.99986587,-1.0001342,0,57.632279,53.533728)">
+          <text
+             class="f0"
+             x="2.6152604"
+             y="57.056583"
+             style="font-size:4.70402px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.354213;stroke-miterlimit:10"
+             id="text36">C</text>
+          <text
+             class="f1"
+             x="2.7536387"
+             y="57.583771"
+             style="font-size:3.29281px;font-family:'Latin Modern Roman';stroke-width:0.354213;stroke-miterlimit:10"
+             id="text37">s</text>
+        </g>
+      </g>
+      <title
+         id="title38">capacior: small</title>
+    </g>
+    <g
+       id="use1-43"
+       transform="translate(102.52103,153.00273)">
+      <g
+         transform="matrix(0.7498994,0,0,0.75,11.241833,3.6209769)"
+         id="g43">
+        <title
+           id="title39">resistor: small</title>
+        <g
+           fill="none"
+           style="stroke-width:1.33342"
+           id="g40">
+          <path
+             d="m 8.3628218,36.299968 v -5.650517 m 0,-8.689538 0,-38.922257"
+             style="stroke:#000000;stroke-width:0.352889;stroke-miterlimit:10"
+             id="path39"
+             sodipodi:nodetypes="cccc" />
+          <path
+             d="M 8.3628218,30.764617 6.787818,29.777914 9.9378256,28.333815 6.787818,26.88972 9.9378256,25.445624 6.787818,24.001525 9.9378256,22.557426 8.3628218,21.835376"
+             style="stroke:#000000;stroke-width:0.352801;stroke-linejoin:bevel;stroke-miterlimit:10"
+             id="path40" />
+        </g>
+        <g
+           style="stroke-width:1.33342"
+           id="g41"
+           transform="translate(-20.111031,0.88194444)">
+          <text
+             class="f0"
+             x="4.3319635"
+             y="27.056585"
+             style="font-size:4.70402px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.354213;stroke-miterlimit:10"
+             id="text40">R</text>
+          <text
+             class="f1"
+             x="4.4861627"
+             y="28.642103"
+             style="font-size:3.29281px;font-family:'Latin Modern Roman';stroke-width:0.354213;stroke-miterlimit:10"
+             id="text41">LOAD</text>
+        </g>
+      </g>
+      <title
+         id="title43">resistor: small</title>
+    </g>
+    <g
+       id="use5"
+       transform="translate(67.461198,153.00273)">
+      <g
+         transform="matrix(0.7498994,0,0,0.75,11.241833,3.6209769)"
+         id="g47">
+        <title
+           id="title44">resistor: small</title>
+        <g
+           fill="none"
+           style="stroke-width:1.33342"
+           id="g45">
+          <path
+             d="m 8.3628218,36.299968 v -5.650517 m 0,-8.689538 0,-38.961128"
+             style="stroke:#000000;stroke-width:0.352889;stroke-miterlimit:10"
+             id="path44"
+             sodipodi:nodetypes="cccc" />
+          <path
+             d="M 8.3628218,30.764617 6.787818,29.777914 9.9378256,28.333815 6.787818,26.88972 9.9378256,25.445624 6.787818,24.001525 9.9378256,22.557426 8.3628218,21.835376"
+             style="stroke:#000000;stroke-width:0.352801;stroke-linejoin:bevel;stroke-miterlimit:10"
+             id="path45" />
+        </g>
+      </g>
+      <title
+         id="title48">resistor: small</title>
+    </g>
+    <g
+       id="use1-3"
+       transform="translate(111.67016,182.09703)"><path
+   d="M 8.36282,0.40001863"
+   fill="none"
+   style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+   id="path48" />
+<path
+   d="M 8.36282,0.40001863 V 4.4429286"
+   fill="none"
+   style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+   id="path49" />
+<path
+   id="path50"
+   style="stroke:#000000;stroke-width:0.246944;stroke-miterlimit:10;stroke-dasharray:none"
+   d="m 6.26281,4.4429286 h 4.20002 M 6.96285,5.3714523 H 9.76279 M 7.48783,6.2999759 h 1.74998" />
+     <title
+   id="title50">ground</title>
+</g>
+    <g
+       id="use6"
+       transform="translate(76.623094,182.09703)"><path
+   d="M 8.36282,0.40001863"
+   fill="none"
+   style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+   id="path51" />
+<path
+   d="M 8.36282,0.40001863 V 4.4429286"
+   fill="none"
+   style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+   id="path52" />
+<path
+   id="path53"
+   style="stroke:#000000;stroke-width:0.246944;stroke-miterlimit:10;stroke-dasharray:none"
+   d="m 6.26281,4.4429286 h 4.20002 M 6.96285,5.3714523 H 9.76279 M 7.48783,6.2999759 h 1.74998" />
+     <title
+   id="title54">ground</title>
+</g>
+    <g
+       id="use1-38"
+       transform="translate(-352.52899,66.976339)">
+      <title
+         id="title55">vdd</title>
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.705556;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000;stop-opacity:1"
+         d="m 432.5131,28.968435 44.16411,0"
+         id="path55"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g57"
+         transform="translate(236.95756,85.216801)">
+        <title
+           id="title56">label2</title>
+        <text
+           x="215.75513"
+           y="-57.746479"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text56"><tspan
+             x="215.75513"
+             y="-57.746479"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan56">V</tspan></text>
+        <text
+           x="215.88588"
+           y="-57.231068"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text57"><tspan
+             x="215.88588"
+             y="-57.231068"
+             style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+             id="tspan57">DD</tspan></text>
+        <title
+           id="title57">label2</title>
+      </g>
+      <title
+         id="title58">vdd</title>
+      <path
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+         d="m 472.56016,28.968435 v 1.999999"
+         id="path58" />
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.705556;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000;stop-opacity:1"
+         d="M 483.72529,28.968435 H 527.8894"
+         id="path84"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g85"
+         transform="translate(288.16975,85.216801)">
+        <title
+           id="title84">label2</title>
+        <text
+           x="215.75513"
+           y="-57.746479"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text84"><tspan
+             x="215.75513"
+             y="-57.746479"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan84">V</tspan></text>
+        <text
+           x="215.88588"
+           y="-57.231068"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text85"><tspan
+             x="215.88588"
+             y="-57.231068"
+             style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+             id="tspan85">DD</tspan></text>
+        <title
+           id="title85">label2</title>
+      </g>
+      <path
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+         d="m 523.77235,28.968435 v 1.999999"
+         id="path85" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 84.996077,119.93584 -0.01201,7.10802 0.01201,-0.012"
+       id="path59" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 95.021018,114.83687 0.03396,5.39969"
+       id="path60"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 109.90944,114.83687 0.034,5.39969"
+       id="path61"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 95.063468,120.12619 H 85.011209 v -0.017"
+       id="path62" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 120.05827,120.12619 h -10.05225 v -0.017"
+       id="path63" />
+    <g
+       id="g69"
+       transform="matrix(1,0,0,-1,323.72406,298.99766)">
+      <title
+         id="title63">current: alternative</title>
+      <g
+         id="g67">
+        <path
+           d="m -187.48689,202.91865 v -10.80021 m 0,-6.30003 v -6.84998"
+           fill="none"
+           id="path64"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="cccc" />
+        <path
+           d="m -190.6369,188.96843 c 0,1.73972 1.41029,3.15001 3.15001,3.15001 1.73973,0 3.15002,-1.41029 3.15002,-3.15001 0,-1.73973 -1.41029,-3.15002 -3.15002,-3.15002 -1.73972,0 -3.15001,1.41029 -3.15001,3.15002 z m 3.15001,0"
+           fill="none"
+           id="path65"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,191.17342 v -4.41"
+           fill="none"
+           id="path66"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,188.00591 h 0.69999 l -0.69999,-1.48748 -0.69999,1.48748 z"
+           id="path67"
+           style="fill:#000000;stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+      </g>
+      <g
+         id="g68"
+         transform="matrix(1,0,0,-1,10.715625,378.07383)">
+        <text
+           class="f0"
+           x="-193.16901"
+           y="189.72504"
+           id="text67"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10"><tspan
+             style="font-size:3.52778px;text-align:end;text-anchor:end"
+             id="tspan67">I</tspan></text>
+        <text
+           class="f1"
+           x="-193.09666"
+           y="190.25221"
+           id="text68"
+           style="font-size:2.46944px;font-family:'Latin Modern Roman';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10">nc/2</text>
+      </g>
+      <title
+         id="title68">current: alternative</title>
+      <g
+         id="g113"
+         transform="matrix(1,0,0,-1,30.294792,378.07383)">
+        <text
+           class="f0"
+           x="-193.16901"
+           y="189.72504"
+           id="text112"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10"><tspan
+             style="font-size:3.52778px;text-align:end;text-anchor:end"
+             id="tspan112">I</tspan></text>
+        <text
+           class="f1"
+           x="-193.09666"
+           y="190.25221"
+           id="text113"
+           style="font-size:2.46944px;font-family:'Latin Modern Roman';fill:#000000;stroke:none;stroke-width:0.265642;stroke-miterlimit:10">nc/2</text>
+      </g>
+    </g>
+    <g
+       id="g76"
+       transform="matrix(1,0,0,-1,358.72607,298.94856)">
+      <title
+         id="title71">current: alternative</title>
+      <g
+         id="g74">
+        <path
+           d="m -187.48689,201.06547 v -8.94703 m 0,-6.30003 v -13.94599"
+           fill="none"
+           id="path71"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="cccc" />
+        <path
+           d="m -190.6369,188.96843 c 0,1.73972 1.41029,3.15001 3.15001,3.15001 1.73973,0 3.15002,-1.41029 3.15002,-3.15001 0,-1.73973 -1.41029,-3.15002 -3.15002,-3.15002 -1.73972,0 -3.15001,1.41029 -3.15001,3.15002 z m 3.15001,0"
+           fill="none"
+           id="path72"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,191.17342 v -4.41"
+           fill="none"
+           id="path73"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+        <path
+           d="m -187.48689,188.00591 h 0.69999 l -0.69999,-1.48748 -0.69999,1.48748 z"
+           id="path74"
+           style="fill:#000000;stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none" />
+      </g>
+      <title
+         id="title75">current: alternative</title>
+    </g>
+    <g
+       id="g84"
+       transform="rotate(-90,121.47276,17.170538)">
+      <g
+         transform="matrix(0.7498994,0,0,0.75,12.241833,7.243453)"
+         id="g83">
+        <title
+           id="title80">capacior: small</title>
+        <g
+           fill="none"
+           style="stroke-width:1.33342"
+           id="g81">
+          <path
+             d="m 8.3628218,66.299967 v -8.950019 m 0,-2.099954 v -8.950019"
+             style="stroke:#000000;stroke-width:0.352889;stroke-miterlimit:10"
+             id="path80" />
+          <path
+             d="M 5.2128071,57.349948 H 11.512836 M 5.2128071,55.249994 h 6.3000289"
+             style="stroke:#000000;stroke-width:0.352801;stroke-miterlimit:10"
+             id="path81" />
+        </g>
+        <g
+           style="stroke-width:1.33342"
+           id="g82"
+           transform="matrix(0,0.99986587,-1.0001342,0,57.632279,53.533728)">
+          <text
+             class="f0"
+             x="2.6152604"
+             y="57.056583"
+             style="font-size:4.70402px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.354213;stroke-miterlimit:10"
+             id="text81">C</text>
+          <text
+             class="f1"
+             x="2.7536387"
+             y="57.583771"
+             style="font-size:3.29281px;font-family:'Latin Modern Roman';stroke-width:0.354213;stroke-miterlimit:10"
+             id="text82">nc</text>
+        </g>
+      </g>
+      <title
+         id="title83">capacior: small</title>
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 136.20826,119.93584 -0.012,7.10802 0.012,-0.012"
+       id="path86" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 146.27565,120.12619 h -10.05226 v -0.017"
+       id="path89" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 171.27046,120.12619 h -10.05225 v -0.017"
+       id="path90" />
+    <g
+       id="g97"
+       transform="matrix(-1,0,0,1,184.70407,-84.027434)">
+      <title
+         id="title90">mos: pmos analog</title>
+      <g
+         id="g95">
+        <path
+           d="m 48.51311,210.97907 -5e-6,2.97872 h -3.674962"
+           fill="none"
+           id="path91"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           d="m 44.838143,218.00035 h 3.674962 l 0,13.50799"
+           fill="none"
+           id="path92"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           id="path93"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none"
+           d="m 43.956183,213.82546 v 4.30722 m 0.88196,-5.04111 v 5.775" />
+        <path
+           d="m 46.513108,213.96843 v 0.6757 l -1.560815,-0.6757 1.560815,-0.6757 z"
+           stroke="none"
+           id="path94"
+           style="stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="M 43.956183,215.97907 H 41.513105"
+           fill="none"
+           id="path95"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      </g>
+      <g
+         transform="matrix(-1,0,0,1,272.4546,278.92075)"
+         id="g96">
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text95"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan95">M</tspan></text>
+        <text
+           x="221.06665"
+           y="-61.473885"
+           style="font-size:2.46944px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text96"><tspan
+             sodipodi:role="line"
+             id="tspan111"
+             x="221.06665"
+             y="-61.473885"><tspan
+               x="221.06665"
+               y="-61.473885"
+               style="font-size:2.46944px;font-family:'Latin Modern Roman';stroke-width:0.264583"
+               id="tspan96">3</tspan></tspan></text>
+      </g>
+      <title
+         id="title96">mos: pmos analog</title>
+    </g>
+    <g
+       id="g103"
+       transform="translate(122.74001,-84.027434)">
+      <title
+         id="title97">mos: pmos analog</title>
+      <g
+         id="g101">
+        <path
+           d="m 48.51311,210.97907 -5e-6,2.97872 h -3.674962"
+           fill="none"
+           id="path97"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           d="m 44.838143,218.00035 h 3.674962 l 0,20.91686"
+           fill="none"
+           id="path98"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="ccc" />
+        <path
+           id="path99"
+           style="stroke:#000000;stroke-width:0.264583;stroke-miterlimit:10;stroke-dasharray:none"
+           d="m 43.956183,213.82546 v 4.30722 m 0.88196,-5.04111 v 5.775" />
+        <path
+           d="m 46.513108,213.96843 v 0.6757 l -1.560815,-0.6757 1.560815,-0.6757 z"
+           stroke="none"
+           id="path100"
+           style="stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="M 43.956183,215.97907 H 41.513105"
+           fill="none"
+           id="path101"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      </g>
+      <g
+         transform="translate(-168.13716,278.92075)"
+         id="g102">
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text101"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan101">M</tspan></text>
+        <text
+           x="221.06665"
+           y="-61.473885"
+           style="font-size:2.46944px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text102"><tspan
+             x="221.06665"
+             y="-61.473885"
+             style="font-size:2.46944px;font-family:'Latin Modern Roman';stroke-width:0.264583"
+             id="tspan102">4</tspan></text>
+      </g>
+      <title
+         id="title102">mos: pmos analog</title>
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 171.38241,143.88939 h -11.35589 l -13.05139,-11.95876 -3.83016,0.024"
+       id="path104"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 136.08039,143.88939 h 11.35589 l 13.05139,-11.95876 3.83016,0.024"
+       id="path105"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 85.03668,154.99497 H 175.0296"
+       id="path106"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 119.9479,147.5237 c 55.15159,0 55.15159,0 55.15159,0"
+       id="path107" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 126.87581,131.90194 v 10.86731 H 64.660478"
+       id="path108" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 78.108769,131.90194 H 64.79632"
+       id="path109" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7"
+       transform="translate(118.88185,151.67469)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-9"
+       transform="translate(118.8373,140.62193)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-2"
+       transform="translate(83.814055,140.56233)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-4"
+       transform="translate(83.800762,144.15887)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-90"
+       transform="translate(67.685626,144.26737)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-8"
+       transform="translate(32.627683,151.72856)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-6"
+       transform="translate(32.630286,116.78845)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-84"
+       transform="translate(42.68185,116.7983)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-88"
+       transform="translate(57.62759,116.85489)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-5"
+       transform="translate(67.663054,116.7767)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-7"
+       transform="translate(83.908389,116.83388)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-7-54"
+       transform="translate(118.8467,116.83432)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node1"
+       id="use1-73"
+       transform="translate(136.64593,144.22436)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node1"
+       id="use109"
+       transform="translate(136.64593,151.69492)" />
+    <g
+       id="use1-0"
+       transform="translate(-145.89957,188.03936)">
+      <title
+         id="title116">label2</title>
+      <text
+         x="215.75513"
+         y="-57.746479"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text117"><tspan
+           x="215.75513"
+           y="-57.746479"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan116">V</tspan></text>
+      <text
+         x="215.88588"
+         y="-57.231068"
+         style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text118"><tspan
+           x="215.88588"
+           y="-57.231068"
+           dx="0"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+           id="tspan117">inP</tspan></text>
+      <title
+         id="title118">label2</title>
+      <text
+         x="215.75513"
+         y="-46.501686"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text119"><tspan
+           x="215.75513"
+           y="-46.501686"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan118">V</tspan></text>
+      <text
+         x="215.88588"
+         y="-45.986275"
+         style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text120"><tspan
+           x="215.88588"
+           y="-45.986275"
+           dx="0"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+           id="tspan119">inN</tspan></text>
+    </g>
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node1"
+       id="use1-00"
+       transform="matrix(-1,0,0,1,103.21795,128.60215)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node1"
+       id="use110"
+       transform="matrix(-1,0,0,1,103.21795,139.46791)" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;-inkscape-font-specification:'Helvetica Neue, Helvetica, Arial, sans-serif, Normal';writing-mode:lr-tb;direction:ltr;fill:#008000;stroke-width:0.264583"
+       x="71.4375"
+       y="130.43958"
+       id="text116"><tspan
+         sodipodi:role="line"
+         id="tspan115"
+         style="stroke-width:0.264583"></tspan></text>
+    <g
+       id="g124"
+       transform="translate(-33.716237,206.16332)">
+      <title
+         id="title120">label2</title>
+      <text
+         x="215.75513"
+         y="-57.746479"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text121"><tspan
+           x="215.75513"
+           y="-57.746479"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan120">V</tspan></text>
+      <text
+         x="215.88588"
+         y="-57.231068"
+         style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text122"><tspan
+           x="215.88588"
+           y="-57.231068"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+           id="tspan121">outP</tspan></text>
+      <title
+         id="title122">label2</title>
+      <text
+         x="215.75513"
+         y="-49.941269"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text123"><tspan
+           x="215.75513"
+           y="-49.941269"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan122">V</tspan></text>
+      <text
+         x="215.88588"
+         y="-49.425858"
+         style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';text-decoration-color:#000000;letter-spacing:0.0978958px;word-spacing:0px;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text124"><tspan
+           x="215.88588"
+           y="-49.425858"
+           style="font-size:2.46944px;line-height:0;font-family:'Latin Modern Roman';letter-spacing:0.0978958px;word-spacing:0px;stroke-width:0.264583"
+           id="tspan123">outN</tspan></text>
+    </g>
+  </g>
+</svg>

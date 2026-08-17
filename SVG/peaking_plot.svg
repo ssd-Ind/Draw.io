@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 920 450"
+   width="100%"
+   height="100%"
+   version="1.1"
+   id="svg50"
+   sodipodi:docname="peaking_plot.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview50"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.7933333"
+     inkscape:cx="460.03717"
+     inkscape:cy="225"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g48" />
+  <!-- Background -->
+  <!-- Outer Plot Frame Border -->
+  <rect
+     x="85"
+     y="45"
+     width="665"
+     height="340"
+     fill="none"
+     stroke="#666666"
+     stroke-width="1.2"
+     id="rect2" />
+  <!-- Global Styles -->
+  <defs
+     id="defs2">
+    <style
+       id="style2">
+      .grid-major { stroke: #e2e8f0; stroke-width: 1; }
+      .grid-minor { stroke: #f1f5f9; stroke-width: 0.6; }
+      .axis-tick { stroke: #333333; stroke-width: 1.5; }
+      
+      /* Enlarged and Bold Axis Typography */
+      .axis-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #111827; }
+      .axis-label { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 900; fill: #111827; }
+      
+      .title-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 24px; fill: #111827; }
+      
+      /* Innovative Tag Styling */
+      .tag-bg { fill: #2d3748; stroke-width: 1.5; }
+      .tag-text { font-family: 'Segoe UI', monospace; font-size: 12px; font-weight: bold; fill: #ffffff; }
+      .leader-line { stroke: #4a5568; stroke-width: 1.2; stroke-dasharray: 3 3; }
+      
+      /* Curve Colors matched to original image */
+      .curve-m8 { stroke: #0000b8; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+      .curve-m7 { stroke: #00c4cc; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+      .curve-m6 { stroke: #00c800; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+      .curve-m5 { stroke: #cccc00; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <!-- ========================================== -->
+  <!-- GRID LINES (Logarithmic X, Linear Y) -->
+  <!-- ========================================== -->
+  <g
+     id="grid">
+    <!-- Y-Axis Grid Lines (Linear from -5.0 to 7.5) -->
+    <!-- -5.0 -->
+    <line
+       x1="85"
+       y1="385"
+       x2="750"
+       y2="385"
+       class="grid-major"
+       id="line2" />
+    <!-- -2.5 -->
+    <line
+       x1="85"
+       y1="317"
+       x2="750"
+       y2="317"
+       class="grid-major"
+       id="line3" />
+    <!--  0.0 -->
+    <line
+       x1="85"
+       y1="249"
+       x2="750"
+       y2="249"
+       class="grid-major"
+       id="line4" />
+    <!--  2.5 -->
+    <line
+       x1="85"
+       y1="181"
+       x2="750"
+       y2="181"
+       class="grid-major"
+       id="line5" />
+    <!--  5.0 -->
+    <line
+       x1="85"
+       y1="113"
+       x2="750"
+       y2="113"
+       class="grid-major"
+       id="line6" />
+    <!--  7.5 -->
+    <line
+       x1="85"
+       y1="45"
+       x2="750"
+       y2="45"
+       class="grid-major"
+       id="line7" />
+    <!-- X-Axis Major Decades (10^6 to 10^10) -->
+    <line
+       x1="224"
+       y1="45"
+       x2="224"
+       y2="385"
+       class="grid-major"
+       id="line8" />
+    <line
+       x1="363"
+       y1="45"
+       x2="363"
+       y2="385"
+       class="grid-major"
+       id="line9" />
+    <line
+       x1="502"
+       y1="45"
+       x2="502"
+       y2="385"
+       class="grid-major"
+       id="line10" />
+    <line
+       x1="641"
+       y1="45"
+       x2="641"
+       y2="385"
+       class="grid-major"
+       id="line11" />
+    <!-- Logarithmic Sub-grids -->
+    <!-- Between 10^8 and 10^9 -->
+    <line
+       x1="404.8"
+       y1="45"
+       x2="404.8"
+       y2="385"
+       class="grid-minor"
+       id="line12" />
+    <line
+       x1="429.2"
+       y1="45"
+       x2="429.2"
+       y2="385"
+       class="grid-minor"
+       id="line13" />
+    <line
+       x1="446.6"
+       y1="45"
+       x2="446.6"
+       y2="385"
+       class="grid-minor"
+       id="line14" />
+    <line
+       x1="460.1"
+       y1="45"
+       x2="460.1"
+       y2="385"
+       class="grid-minor"
+       id="line15" />
+    <line
+       x1="471.1"
+       y1="45"
+       x2="471.1"
+       y2="385"
+       class="grid-minor"
+       id="line16" />
+    <line
+       x1="480.4"
+       y1="45"
+       x2="480.4"
+       y2="385"
+       class="grid-minor"
+       id="line17" />
+    <line
+       x1="488.6"
+       y1="45"
+       x2="488.6"
+       y2="385"
+       class="grid-minor"
+       id="line18" />
+    <line
+       x1="495.7"
+       y1="45"
+       x2="495.7"
+       y2="385"
+       class="grid-minor"
+       id="line19" />
+    <!-- Between 10^9 and 10^10 -->
+    <line
+       x1="543.8"
+       y1="45"
+       x2="543.8"
+       y2="385"
+       class="grid-minor"
+       id="line20" />
+    <line
+       x1="568.2"
+       y1="45"
+       x2="568.2"
+       y2="385"
+       class="grid-minor"
+       id="line21" />
+    <line
+       x1="585.6"
+       y1="45"
+       x2="585.6"
+       y2="385"
+       class="grid-minor"
+       id="line22" />
+    <line
+       x1="599.1"
+       y1="45"
+       x2="599.1"
+       y2="385"
+       class="grid-minor"
+       id="line23" />
+    <line
+       x1="610.1"
+       y1="45"
+       x2="610.1"
+       y2="385"
+       class="grid-minor"
+       id="line24" />
+    <line
+       x1="619.4"
+       y1="45"
+       x2="619.4"
+       y2="385"
+       class="grid-minor"
+       id="line25" />
+    <line
+       x1="627.6"
+       y1="45"
+       x2="627.6"
+       y2="385"
+       class="grid-minor"
+       id="line26" />
+    <line
+       x1="634.7"
+       y1="45"
+       x2="634.7"
+       y2="385"
+       class="grid-minor"
+       id="line27" />
+  </g>
+  <!-- ========================================== -->
+  <!-- AXIS TICKS & TEXT LABELS -->
+  <!-- ========================================== -->
+  <g
+     id="axes-labels">
+    <!-- Y-Axis Text -->
+    <text
+       x="74"
+       y="50"
+       class="axis-text"
+       text-anchor="end"
+       id="text27">7.5</text>
+    <text
+       x="74"
+       y="118"
+       class="axis-text"
+       text-anchor="end"
+       id="text28">5.0</text>
+    <text
+       x="74"
+       y="186"
+       class="axis-text"
+       text-anchor="end"
+       id="text29">2.5</text>
+    <text
+       x="74"
+       y="254"
+       class="axis-text"
+       text-anchor="end"
+       id="text30">0.0</text>
+    <text
+       x="74"
+       y="322"
+       class="axis-text"
+       text-anchor="end"
+       id="text31">-2.5</text>
+    <text
+       x="74"
+       y="390"
+       class="axis-text"
+       text-anchor="end"
+       id="text32">-5.0</text>
+    <text
+       x="30"
+       y="215"
+       class="axis-label"
+       transform="rotate(-90 30 215)"
+       text-anchor="middle"
+       id="text33">(dB)</text>
+    <!-- X-Axis Text Decades -->
+    <text
+       x="85"
+       y="414"
+       class="axis-text"
+       text-anchor="middle"
+       id="text34">10⁶</text>
+    <text
+       x="224"
+       y="414"
+       class="axis-text"
+       text-anchor="middle"
+       id="text35">10⁷</text>
+    <text
+       x="363"
+       y="414"
+       class="axis-text"
+       text-anchor="middle"
+       id="text36">10⁸</text>
+    <text
+       x="502"
+       y="414"
+       class="axis-text"
+       text-anchor="middle"
+       id="text37">10⁹</text>
+    <text
+       x="641"
+       y="414"
+       class="axis-text"
+       text-anchor="middle"
+       id="text38">10¹⁰</text>
+    <text
+       x="412"
+       y="435"
+       class="axis-label"
+       text-anchor="middle"
+       id="text39">freq (Hz)</text>
+  </g>
+  <!-- ========================================== -->
+  <!-- PEAKING RESPONSE CURVES -->
+  <!-- ========================================== -->
+  <path
+     d="M 85,248 H 250 C 350,247 440.52044,222.2119 486.52044,180.2119 506.52044,157.2119 531,120 546,117 c 15,-4 30,14 50,54 40,80 80,164 100,214"
+     class="curve-m5"
+     id="path39"
+     sodipodi:nodetypes="ccccsc" />
+  <path
+     d="M 85,248 L 250,248 C 340,247 430,215 476,158 C 501,125 521,88 536,88 C 551,88 571,121 591,166 C 631,256 671,340 694,385"
+     class="curve-m6"
+     id="path40" />
+  <path
+     d="M 85,248 L 250,248 C 330,247 415,200 461,133 C 491,90 511,63 526,63 C 541,63 564,106 586,156 C 628,251 668,340 692,385"
+     class="curve-m7"
+     id="path41" />
+  <path
+     d="M 85,248 L 250,248 C 320,247 400,186 446,115 C 481,68 504,47 518,47 C 534,47 556,92 581,146 C 624,246 666,340 690,385"
+     class="curve-m8"
+     id="path42" />
+  <!-- ========================================== -->
+  <!-- RESPONSE PEAK INTERSECTION DOTS -->
+  <!-- ========================================== -->
+  <circle
+     cx="546"
+     cy="117"
+     r="5"
+     fill="#ffffff"
+     stroke="#cccc00"
+     stroke-width="3"
+     id="circle42" />
+  <circle
+     cx="536"
+     cy="88"
+     r="5"
+     fill="#ffffff"
+     stroke="#00c800"
+     stroke-width="3"
+     id="circle43" />
+  <circle
+     cx="526"
+     cy="63"
+     r="5"
+     fill="#ffffff"
+     stroke="#00c4cc"
+     stroke-width="3"
+     id="circle44" />
+  <circle
+     cx="518"
+     cy="47"
+     r="5"
+     fill="#ffffff"
+     stroke="#0000b8"
+     stroke-width="3"
+     id="circle45" />
+  <!-- ========================================== -->
+  <!-- INNOVATIVE ANTI-COLLISION CALLOUT LABELS -->
+  <!-- ========================================== -->
+  <!-- M8: Points UP & Left -->
+  <g
+     id="g45"
+     transform="translate(-70.817844,41.821561)">
+    <line
+       x1="584.31671"
+       y1="5.2868071"
+       x2="480.04013"
+       y2="23.77639"
+       class="leader-line"
+       id="line45" />
+    <rect
+       x="260"
+       y="10"
+       width="215"
+       height="26"
+       rx="5"
+       class="tag-bg"
+       stroke="#0000b8"
+       id="rect45" />
+    <text
+       x="270"
+       y="27"
+       class="tag-text"
+       id="text45">M8: 2.23872GHz | 6.22155dB</text>
+  </g>
+  <!-- M7: Points DOWN & Left -->
+  <g
+     id="g46"
+     transform="translate(-44.052045,-7.2490706)">
+    <line
+       x1="565.49219"
+       y1="69.223068"
+       x2="460.09891"
+       y2="134.91077"
+       class="leader-line"
+       id="line46" />
+    <rect
+       x="235"
+       y="122"
+       width="215"
+       height="26"
+       rx="5"
+       class="tag-bg"
+       stroke="#00c4cc"
+       id="rect46" />
+    <text
+       x="245"
+       y="139"
+       class="tag-text"
+       id="text46">M7: 2.51189GHz | 5.67580dB</text>
+  </g>
+  <!-- M6: Points UP & Right -->
+  <g
+     id="g47">
+    <line
+       x1="536"
+       y1="88"
+       x2="570"
+       y2="35"
+       class="leader-line"
+       id="line47" />
+    <rect
+       x="575"
+       y="20"
+       width="215"
+       height="26"
+       rx="5"
+       class="tag-bg"
+       stroke="#00c800"
+       id="rect47" />
+    <text
+       x="585"
+       y="37"
+       class="tag-text"
+       id="text47">M6: 2.88403GHz | 4.27419dB</text>
+  </g>
+  <!-- M5: Points DOWN & Right -->
+  <g
+     id="g48"
+     transform="translate(-30.111524,2.2304833)">
+    <line
+       x1="577.13898"
+       y1="118.63332"
+       x2="606.11383"
+       y2="175.03192"
+       class="leader-line"
+       id="line48" />
+    <rect
+       x="605"
+       y="162"
+       width="215"
+       height="26"
+       rx="5"
+       class="tag-bg"
+       stroke="#cccc00"
+       id="rect48" />
+    <text
+       x="615"
+       y="179"
+       class="tag-text"
+       id="text48">M5: 3.63078GHz | 2.13248dB</text>
+  </g>
+  <!-- ========================================== -->
+  <!-- DIAGRAM HEADER PANEL -->
+  <!-- ========================================== -->
+  <g
+     transform="translate(87.95539,312.0632)"
+     id="g50">
+    <rect
+       width="255"
+       height="70"
+       fill="#f8f9fa"
+       stroke="#999999"
+       stroke-width="1.2"
+       id="rect49"
+       x="0"
+       y="0" />
+    <text
+       x="15"
+       y="28"
+       class="title-text"
+       font-size="20"
+       id="text49">Gain vs. Frequency</text>
+    <text
+       x="15"
+       y="54"
+       class="title-text"
+       font-size="20"
+       font-weight="bold"
+       id="text50">(Nyquist Peaking)</text>
+  </g>
+</svg>

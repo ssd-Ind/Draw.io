@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 600 450"
+   width="100%"
+   height="100%"
+   version="1.1"
+   id="svg36"
+   sodipodi:docname="Delta_VBE.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview36"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.7933333"
+     inkscape:cx="300"
+     inkscape:cy="225"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg36" />
+  <!-- White Background -->
+  <!-- Global Styles -->
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .grid-line { stroke: #e5e7eb; stroke-width: 1; stroke-dasharray: 4 4; }
+      .axis-line { stroke: #111827; stroke-width: 2; fill: none; stroke-linecap: round; }
+      .axis-tick { stroke: #111827; stroke-width: 1.5; }
+      
+      .axis-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #4b5563; }
+      .axis-label { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #111827; }
+      .title-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #111827; }
+      
+      .ptat-line { stroke: #2563eb; stroke-width: 3.5; fill: none; stroke-linecap: round; }
+      .origin-dot { fill: #ef4444; stroke: #ffffff; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <!-- Title Panel -->
+  <text
+     x="325"
+     y="35"
+     class="title-text"
+     text-anchor="middle"
+     id="text1">ΔV<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan37">BE</tspan> Proportional to Absolute Temperature (PTAT)</text>
+  <!-- ========================================== -->
+  <!-- GRID NETWORK -->
+  <!-- ========================================== -->
+  <g
+     id="grid">
+    <!-- Horizontal Grid Lines -->
+    <line
+       x1="90"
+       y1="310"
+       x2="540"
+       y2="310"
+       class="grid-line"
+       id="line1" />
+    <line
+       x1="90"
+       y1="240"
+       x2="540"
+       y2="240"
+       class="grid-line"
+       id="line2" />
+    <line
+       x1="90"
+       y1="170"
+       x2="540"
+       y2="170"
+       class="grid-line"
+       id="line3" />
+    <line
+       x1="90"
+       y1="100"
+       x2="540"
+       y2="100"
+       class="grid-line"
+       id="line4" />
+    <!-- Vertical Grid Lines -->
+    <line
+       x1="202.5"
+       y1="60"
+       x2="202.5"
+       y2="380"
+       class="grid-line"
+       id="line5" />
+    <line
+       x1="315.0"
+       y1="60"
+       x2="315.0"
+       y2="380"
+       class="grid-line"
+       id="line6" />
+    <line
+       x1="427.5"
+       y1="60"
+       x2="427.5"
+       y2="380"
+       class="grid-line"
+       id="line7" />
+    <line
+       x1="540.0"
+       y1="60"
+       x2="540.0"
+       y2="380"
+       class="grid-line"
+       id="line8" />
+  </g>
+  <!-- ========================================== -->
+  <!-- MAIN PTAT CURVE TRAJECTORY -->
+  <!-- ========================================== -->
+  <!-- Straight positive line running directly out of the exact origin (90, 380) -->
+  <line
+     x1="90"
+     y1="380"
+     x2="520"
+     y2="85"
+     class="ptat-line"
+     id="line9" />
+  <!-- Origin Node Highlight -->
+  <circle
+     cx="90"
+     cy="380"
+     r="5"
+     class="origin-dot"
+     id="circle9" />
+  <!-- ========================================== -->
+  <!-- STRUCTURAL SOLID AXES & TICKS -->
+  <!-- ========================================== -->
+  <g
+     id="axes">
+    <!-- Y-Axis -->
+    <line
+       x1="90"
+       y1="60"
+       x2="90"
+       y2="380"
+       class="axis-line"
+       id="line10" />
+    <!-- X-Axis -->
+    <line
+       x1="90"
+       y1="380"
+       x2="550"
+       y2="380"
+       class="axis-line"
+       id="line11" />
+    <!-- Y-Axis Ticks -->
+    <line
+       x1="83"
+       y1="310"
+       x2="90"
+       y2="310"
+       class="axis-tick"
+       id="line12" />
+    <line
+       x1="83"
+       y1="240"
+       x2="90"
+       y2="240"
+       class="axis-tick"
+       id="line13" />
+    <line
+       x1="83"
+       y1="170"
+       x2="90"
+       y2="170"
+       class="axis-tick"
+       id="line14" />
+    <line
+       x1="83"
+       y1="100"
+       x2="90"
+       y2="100"
+       class="axis-tick"
+       id="line15" />
+    <!-- X-Axis Ticks -->
+    <line
+       x1="202.5"
+       y1="380"
+       x2="202.5"
+       y2="387"
+       class="axis-tick"
+       id="line16" />
+    <line
+       x1="315.0"
+       y1="380"
+       x2="315.0"
+       y2="387"
+       class="axis-tick"
+       id="line17" />
+    <line
+       x1="427.5"
+       y1="380"
+       x2="427.5"
+       y2="387"
+       class="axis-tick"
+       id="line18" />
+    <line
+       x1="540.0"
+       y1="380"
+       x2="540.0"
+       y2="387"
+       class="axis-tick"
+       id="line19" />
+  </g>
+  <!-- ========================================== -->
+  <!-- AXIS LABELS & VALUE TYPOGRAPHY -->
+  <!-- ========================================== -->
+  <g
+     id="typography">
+    <!-- Y-Axis Scale Values -->
+    <text
+       x="75"
+       y="385"
+       class="axis-text"
+       text-anchor="end"
+       id="text19">0</text>
+    <text
+       x="75"
+       y="315"
+       class="axis-text"
+       text-anchor="end"
+       id="text20">25</text>
+    <text
+       x="75"
+       y="245"
+       class="axis-text"
+       text-anchor="end"
+       id="text21">50</text>
+    <text
+       x="75"
+       y="175"
+       class="axis-text"
+       text-anchor="end"
+       id="text22">75</text>
+    <text
+       x="75"
+       y="105"
+       class="axis-text"
+       text-anchor="end"
+       id="text23">100</text>
+    <!-- Y-Axis Label -->
+    <text
+       x="30"
+       y="220"
+       class="axis-label"
+       transform="rotate(-90,30,220)"
+       text-anchor="middle"
+       id="text24">ΔV<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan38">BE</tspan> (mV)</text>
+    <!-- X-Axis Scale Values (Kelvin vs Celsius Dual Notation) -->
+    <text
+       x="90"
+       y="405"
+       class="axis-text"
+       text-anchor="middle"
+       id="text25">0 K</text>
+    <text
+       x="90"
+       y="423"
+       class="axis-text"
+       fill="#9ca3af"
+       text-anchor="middle"
+       id="text26">(-273°C)</text>
+    <text
+       x="202.5"
+       y="405"
+       class="axis-text"
+       text-anchor="middle"
+       id="text27">100 K</text>
+    <text
+       x="202.5"
+       y="423"
+       class="axis-text"
+       fill="#9ca3af"
+       text-anchor="middle"
+       id="text28">(-173°C)</text>
+    <text
+       x="315.0"
+       y="405"
+       class="axis-text"
+       text-anchor="middle"
+       id="text29">200 K</text>
+    <text
+       x="315.0"
+       y="423"
+       class="axis-text"
+       fill="#9ca3af"
+       text-anchor="middle"
+       id="text30">(-73°C)</text>
+    <text
+       x="427.5"
+       y="405"
+       class="axis-text"
+       text-anchor="middle"
+       id="text31">300 K</text>
+    <text
+       x="427.5"
+       y="423"
+       class="axis-text"
+       fill="#9ca3af"
+       text-anchor="middle"
+       id="text32">(+27°C)</text>
+    <text
+       x="540.0"
+       y="405"
+       class="axis-text"
+       text-anchor="middle"
+       id="text33">400 K</text>
+    <text
+       x="540.0"
+       y="423"
+       class="axis-text"
+       fill="#9ca3af"
+       text-anchor="middle"
+       id="text34">(+127°C)</text>
+    <!-- X-Axis Label -->
+    <text
+       x="325"
+       y="445"
+       class="axis-label"
+       text-anchor="middle"
+       id="text35">Temperature</text>
+  </g>
+  <!-- Annotation Note -->
+  <text
+     x="263.25278"
+     y="164.03346"
+     font-family="'Segoe UI', sans-serif"
+     font-size="13px"
+     font-weight="bold"
+     fill="#2563eb"
+     id="text36">Slope = (k/q)×ln(N)</text>
+</svg>

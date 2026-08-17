@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="100%" height="100%">
+  <defs>
+    <style>
+      .plot-bg { fill: #F9F8F6; }
+      .border-slate { fill: none; stroke: #475569; stroke-width: 2; }
+      .grid-line { fill: none; stroke: #E2E8F0; stroke-width: 1.2; }
+      
+      /* Typography styling matching engineering aesthetics */
+      .axis-title { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #1E293B; text-anchor: middle; }
+      .label-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #1E293B; }
+      .x-label-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #1E293B; text-anchor: end; }
+      .banner-text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #A76E43; text-anchor: middle; }
+      
+      /* Data Elements styling */
+      .limit-line { fill: none; stroke: #B47B55; stroke-width: 4; stroke-linecap: round; }
+      .data-dot { fill: #708090; opacity: 0.95; }
+    </style>
+  </defs>
+
+  <!-- Background grid outer alignment frame -->
+  <rect x="0" y="0" width="920" height="400" fill="#F1F5F9" opacity="0.2" />
+
+  <!-- Core Plot Canvas Box Area -->
+  <!-- X ranges from 90 to 890 (800px width), Y ranges from 30 to 310 (280px height) -->
+  <rect x="90" y="30" width="800" height="280" class="plot-bg" />
+  
+  <!-- ============================================================================== -->
+  <!-- GRID ENGINE & INTERNAL MAPPINGS                                                -->
+  <!-- ============================================================================== -->
+  <!-- Vertical Grid Lines (15 segments for the repeating -45°C, 25°C, 130°C steps) -->
+  <!-- Pitch: 800 width / 15 intervals = 53.33px distance -->
+  <line x1="143.3" y1="30" x2="143.3" y2="310" class="grid-line" />
+  <line x1="196.7" y1="30" x2="196.7" y2="310" class="grid-line" />
+  <line x1="250.0" y1="30" x2="250.0" y2="310" class="grid-line" />
+  <line x1="303.3" y1="30" x2="303.3" y2="310" class="grid-line" />
+  <line x1="356.7" y1="30" x2="356.7" y2="310" class="grid-line" />
+  <line x1="410.0" y1="30" x2="410.0" y2="310" class="grid-line" />
+  <line x1="463.3" y1="30" x2="463.3" y2="310" class="grid-line" />
+  <line x1="516.7" y1="30" x2="516.7" y2="310" class="grid-line" />
+  <line x1="570.0" y1="30" x2="570.0" y2="310" class="grid-line" />
+  <line x1="623.3" y1="30" x2="623.3" y2="310" class="grid-line" />
+  <line x1="676.7" y1="30" x2="676.7" y2="310" class="grid-line" />
+  <line x1="730.0" y1="30" x2="730.0" y2="310" class="grid-line" />
+  <line x1="783.3" y1="30" x2="783.3" y2="310" class="grid-line" />
+  <line x1="836.7" y1="30" x2="836.7" y2="310" class="grid-line" />
+
+  <!-- Main Structural Plot Border Boundary -->
+  <rect x="90" y="30" width="800" height="280" class="border-slate" />
+
+  <!-- ============================================================================== -->
+  <!-- AXIS TITLES & LABELS                                                           -->
+  <!-- ============================================================================== -->
+  <!-- Y-Axis Ticks & Bold Labels (0 to 6 Hz, 1 unit = 46.66px vertical step) -->
+  <text x="75" y="316" class="label-text" text-anchor="end">0</text>
+  <text x="75" y="269" class="label-text" text-anchor="end">1</text>
+  <text x="75" y="223" class="label-text" text-anchor="end">2</text>
+  <text x="75" y="176" class="label-text" text-anchor="end">3</text>
+  <text x="75" y="130" class="label-text" text-anchor="end">4</text>
+  <text x="75" y="83"  class="label-text" text-anchor="end">5</text>
+  <text x="75" y="36"  class="label-text" text-anchor="end">6</text>
+  
+  <text x="30" y="170" class="axis-title" transform="rotate(-90,30,170)">Error (Hz)</text>
+
+  <!-- X-Axis Rotated Dynamic Labels (5 groups of -45°C, 25°C, 130°C) -->
+  <!-- Group 1 -->
+  <text x="116.7" y="325" class="x-label-text" transform="rotate(-90,116.7,325)">-45°C</text>
+  <text x="170.0" y="325" class="x-label-text" transform="rotate(-90,170.0,325)">25°C</text>
+  <text x="223.3" y="325" class="x-label-text" transform="rotate(-90,223.3,325)">130°C</text>
+  <!-- Group 2 -->
+  <text x="276.7" y="325" class="x-label-text" transform="rotate(-90,276.7,325)">-45°C</text>
+  <text x="330.0" y="325" class="x-label-text" transform="rotate(-90,330.0,325)">25°C</text>
+  <text x="383.3" y="325" class="x-label-text" transform="rotate(-90,383.3,325)">130°C</text>
+  <!-- Group 3 -->
+  <text x="436.7" y="325" class="x-label-text" transform="rotate(-90,436.7,325)">-45°C</text>
+  <text x="490.0" y="325" class="x-label-text" transform="rotate(-90,490.0,325)">25°C</text>
+  <text x="543.3" y="325" class="x-label-text" transform="rotate(-90,543.3,325)">130°C</text>
+  <!-- Group 4 -->
+  <text x="596.7" y="325" class="x-label-text" transform="rotate(-90,596.7,325)">-45°C</text>
+  <text x="650.0" y="325" class="x-label-text" transform="rotate(-90,650.0,325)">25°C</text>
+  <text x="703.3" y="325" class="x-label-text" transform="rotate(-90,703.3,325)">130°C</text>
+  <!-- Group 5 -->
+  <text x="756.7" y="325" class="x-label-text" transform="rotate(-90,756.7,325)">-45°C</text>
+  <text x="810.0" y="325" class="x-label-text" transform="rotate(-90,810.0,325)">25°C</text>
+  <text x="863.3" y="325" class="x-label-text" transform="rotate(-90,863.3,325)">130°C</text>
+
+  <!-- ============================================================================== -->
+  <!-- PERFORMANCE SPECIFICATIONS LABELS                                              -->
+  <!-- ============================================================================== -->
+  <!-- Brown Absolute Max Target Bounds Limit (at 5Hz -> Y = 76.66) -->
+  <line x1="90" y1="76.7" x2="890" y2="76.7" class="limit-line" />
+  <text x="490" y="65" class="banner-text">Absolute Maximum Error &lt; 5Hz</text>
+
+  <!-- ============================================================================== -->
+  <!-- EMPIRICAL SCATTER DOT CLUSTERS                                                 -->
+  <!-- ============================================================================== -->
+  <!-- Column 1: -45°C -->
+  <circle cx="116.7" cy="126" r="4.5" class="data-dot" />
+  <circle cx="116.7" cy="188" r="4.5" class="data-dot" />
+  <circle cx="116.7" cy="207" r="4.5" class="data-dot" />
+  <circle cx="116.7" cy="225" r="4.5" class="data-dot" />
+  <circle cx="116.7" cy="235" r="4.5" class="data-dot" />
+  <circle cx="116.7" cy="250" r="4.5" class="data-dot" />
+  <circle cx="116.7" cy="266" r="4.5" class="data-dot" />
+
+  <!-- Column 2: 25°C -->
+  <circle cx="170.0" cy="121" r="4.5" class="data-dot" />
+  <circle cx="170.0" cy="169" r="4.5" class="data-dot" />
+  <circle cx="170.0" cy="198" r="4.5" class="data-dot" />
+  <circle cx="170.0" cy="209" r="4.5" class="data-dot" />
+  <circle cx="170.0" cy="225" r="4.5" class="data-dot" />
+  <circle cx="170.0" cy="248" r="4.5" class="data-dot" />
+  <circle cx="170.0" cy="251" r="4.5" class="data-dot" />
+
+  <!-- Column 3: 130°C -->
+  <circle cx="223.3" cy="116" r="4.5" class="data-dot" />
+  <circle cx="223.3" cy="156" r="4.5" class="data-dot" />
+  <circle cx="223.3" cy="176" r="4.5" class="data-dot" />
+  <circle cx="223.3" cy="204" r="4.5" class="data-dot" />
+  <circle cx="223.3" cy="218" r="4.5" class="data-dot" />
+  <circle cx="223.3" cy="232" r="4.5" class="data-dot" />
+  <circle cx="223.3" cy="245" r="4.5" class="data-dot" />
+
+  <!-- Column 4: -45°C -->
+  <circle cx="276.7" cy="178" r="4.5" class="data-dot" />
+  <circle cx="276.7" cy="196" r="4.5" class="data-dot" />
+  <circle cx="276.7" cy="216" r="4.5" class="data-dot" />
+  <circle cx="276.7" cy="237" r="4.5" class="data-dot" />
+  <circle cx="276.7" cy="246" r="4.5" class="data-dot" />
+  <circle cx="276.7" cy="254" r="4.5" class="data-dot" />
+  <circle cx="276.7" cy="269" r="4.5" class="data-dot" />
+
+  <!-- Column 5: 25°C -->
+  <circle cx="330.0" cy="111" r="4.5" class="data-dot" />
+  <circle cx="330.0" cy="158" r="4.5" class="data-dot" />
+  <circle cx="330.0" cy="189" r="4.5" class="data-dot" />
+  <circle cx="330.0" cy="201" r="4.5" class="data-dot" />
+  <circle cx="330.0" cy="216" r="4.5" class="data-dot" />
+  <circle cx="330.0" cy="231" r="4.5" class="data-dot" />
+  <circle cx="330.0" cy="251" r="4.5" class="data-dot" />
+
+  <!-- Column 6: 130°C -->
+  <circle cx="383.3" cy="109" r="4.5" class="data-dot" />
+  <circle cx="383.3" cy="142" r="4.5" class="data-dot" />
+  <circle cx="383.3" cy="164" r="4.5" class="data-dot" />
+  <circle cx="383.3" cy="187" r="4.5" class="data-dot" />
+  <circle cx="383.3" cy="205" r="4.5" class="data-dot" />
+  <circle cx="383.3" cy="219" r="4.5" class="data-dot" />
+  <circle cx="383.3" cy="243" r="4.5" class="data-dot" />
+
+  <!-- Column 7: -45°C -->
+  <circle cx="436.7" cy="142" r="4.5" class="data-dot" />
+  <circle cx="436.7" cy="179" r="4.5" class="data-dot" />
+  <circle cx="436.7" cy="201" r="4.5" class="data-dot" />
+  <circle cx="436.7" cy="218" r="4.5" class="data-dot" />
+  <circle cx="436.7" cy="232" r="4.5" class="data-dot" />
+  <circle cx="436.7" cy="245" r="4.5" class="data-dot" />
+  <circle cx="436.7" cy="268" r="4.5" class="data-dot" />
+
+  <!-- Column 8: 25°C -->
+  <circle cx="490.0" cy="118" r="4.5" class="data-dot" />
+  <circle cx="490.0" cy="173" r="4.5" class="data-dot" />
+  <circle cx="490.0" cy="193" r="4.5" class="data-dot" />
+  <circle cx="490.0" cy="209" r="4.5" class="data-dot" />
+  <circle cx="490.0" cy="217" r="4.5" class="data-dot" />
+  <circle cx="490.0" cy="228" r="4.5" class="data-dot" />
+  <circle cx="490.0" cy="258" r="4.5" class="data-dot" />
+
+  <!-- Column 9: 130°C -->
+  <circle cx="543.3" cy="133" r="4.5" class="data-dot" />
+  <circle cx="543.3" cy="160" r="4.5" class="data-dot" />
+  <circle cx="543.3" cy="179" r="4.5" class="data-dot" />
+  <circle cx="543.3" cy="198" r="4.5" class="data-dot" />
+  <circle cx="543.3" cy="216" r="4.5" class="data-dot" />
+  <circle cx="543.3" cy="230" r="4.5" class="data-dot" />
+  <circle cx="543.3" cy="251" r="4.5" class="data-dot" />
+
+  <!-- Column 10: -45°C -->
+  <circle cx="596.7" cy="186" r="4.5" class="data-dot" />
+  <circle cx="596.7" cy="205" r="4.5" class="data-dot" />
+  <circle cx="596.7" cy="223" r="4.5" class="data-dot" />
+  <circle cx="596.7" cy="241" r="4.5" class="data-dot" />
+  <circle cx="596.7" cy="246" r="4.5" class="data-dot" />
+  <circle cx="596.7" cy="253" r="4.5" class="data-dot" />
+  <circle cx="596.7" cy="269" r="4.5" class="data-dot" />
+
+  <!-- Column 11: 25°C -->
+  <circle cx="650.0" cy="135" r="4.5" class="data-dot" />
+  <circle cx="650.0" cy="175" r="4.5" class="data-dot" />
+  <circle cx="650.0" cy="198" r="4.5" class="data-dot" />
+  <circle cx="650.0" cy="211" r="4.5" class="data-dot" />
+  <circle cx="650.0" cy="227" r="4.5" class="data-dot" />
+  <circle cx="650.0" cy="233" r="4.5" class="data-dot" />
+  <circle cx="650.0" cy="260" r="4.5" class="data-dot" />
+
+  <!-- Column 12: 130°C -->
+  <circle cx="703.3" cy="126" r="4.5" class="data-dot" />
+  <circle cx="703.3" cy="166" r="4.5" class="data-dot" />
+  <circle cx="703.3" cy="181" r="4.5" class="data-dot" />
+  <circle cx="703.3" cy="204" r="4.5" class="data-dot" />
+  <circle cx="703.3" cy="218" r="4.5" class="data-dot" />
+  <circle cx="703.3" cy="231" r="4.5" class="data-dot" />
+  <circle cx="703.3" cy="252" r="4.5" class="data-dot" />
+
+  <!-- Column 13: -45°C -->
+  <circle cx="756.7" cy="190" r="4.5" class="data-dot" />
+  <circle cx="756.7" cy="203" r="4.5" class="data-dot" />
+  <circle cx="756.7" cy="221" r="4.5" class="data-dot" />
+  <circle cx="756.7" cy="242" r="4.5" class="data-dot" />
+  <circle cx="756.7" cy="248" r="4.5" class="data-dot" />
+  <circle cx="756.7" cy="254" r="4.5" class="data-dot" />
+  <circle cx="756.7" cy="269" r="4.5" class="data-dot" />
+
+  <!-- Column 14: 25°C -->
+  <circle cx="810.0" cy="142" r="4.5" class="data-dot" />
+  <circle cx="810.0" cy="168" r="4.5" class="data-dot" />
+  <circle cx="810.0" cy="193" r="4.5" class="data-dot" />
+  <circle cx="810.0" cy="209" r="4.5" class="data-dot" />
+  <circle cx="810.0" cy="225" r="4.5" class="data-dot" />
+  <circle cx="810.0" cy="238" r="4.5" class="data-dot" />
+  <circle cx="810.0" cy="259" r="4.5" class="data-dot" />
+
+  <!-- Column 15: 130°C -->
+  <circle cx="863.3" cy="118" r="4.5" class="data-dot" />
+  <circle cx="863.3" cy="157" r="4.5" class="data-dot" />
+  <circle cx="863.3" cy="172" r="4.5" class="data-dot" />
+  <circle cx="863.3" cy="198" r="4.5" class="data-dot" />
+  <circle cx="863.3" cy="214" r="4.5" class="data-dot" />
+  <circle cx="863.3" cy="228" r="4.5" class="data-dot" />
+  <circle cx="863.3" cy="246" r="4.5" class="data-dot" />
+</svg>

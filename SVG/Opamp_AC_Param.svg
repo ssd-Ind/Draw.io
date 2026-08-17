@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="100%" height="100%">
+  <!-- Clean Background -->
+  <rect width="920" height="400" fill="#f8fafc"/>
+
+  <!-- Global Definitions (Styles & Filters) -->
+  <defs>
+    <style>
+      .label-title { font-family: 'SF Pro Display', -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #1e293b; }
+      .label-value { font-family: 'SF Pro Text', -apple-system, 'Segoe UI', monospace, sans-serif; font-size: 14px; font-weight: bold; fill: #334155; }
+      .label-spec { font-family: 'SF Pro Text', -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+      
+      .bounding-box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+      .grid-line { stroke: #e2e8f0; stroke-width: 0.8; }
+      .slider-track { stroke: #cbd5e1; stroke-width: 10; stroke-linecap: round; fill: none; }
+      .threshold-line { stroke: #334155; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
+      
+      .marker-dot { fill: #10b981; }
+    </style>
+
+    <!-- Professional Radial Glow for Passing Target Indicators -->
+    <filter id="greenGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ========================================== -->
+  <!-- GRID GENERATOR MACRO (Common Grid Pattern) -->
+  <!-- ========================================== -->
+  <g id="grid-template" display="none">
+    <!-- Vertical segments inside metric boxes (23 intervals) -->
+    <path d="M 28.26,0 V 46 M 56.52,0 V 46 M 84.78,0 V 46 M 113.04,0 V 46 M 141.3,0 V 46 M 169.56,0 V 46 M 197.82,0 V 46 M 226.08,0 V 46 M 254.34,0 V 46 M 282.6,0 V 46 M 310.86,0 V 46 M 339.12,0 V 46 M 367.38,0 V 46 M 395.64,0 V 46 M 423.9,0 V 46 M 452.16,0 V 46 M 480.42,0 V 46 M 508.68,0 V 46 M 536.94,0 V 46 M 565.2,0 V 46 M 593.46,0 V 46 M 621.72,0 V 46" class="grid-line"/>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- ROW 1: BIAS10_DC (DC Gain) -->
+  <!-- ========================================== -->
+  <g transform="translate(0, 40)">
+    <!-- Label -->
+    <text x="30" y="28" class="label-title">BIAS10_DC (DC Gain)</text>
+    
+    <!-- Component Bounding Box -->
+    <rect x="290" y="0" width="650" height="46" class="bounding-box"/>
+    <use href="#grid-template" x="290" y="0"/>
+    
+    <!-- Base Slider Track -->
+    <line x1="305" y1="23" x2="925" y2="23" class="slider-track"/>
+    
+    <!-- Spec Boundary Target Line (> 50 dB) -->
+    <line x1="398" y1="0" x2="398" y2="46" class="threshold-line"/>
+    <text x="398" y="-10" class="label-spec" text-anchor="middle">&gt; 50 dB</text>
+    
+    <!-- Extreme Constraints Text -->
+    <text x="290" y="64" class="label-value" text-anchor="start">54.74</text>
+    <text x="940" y="64" class="label-value" text-anchor="end">99.28</text>
+    
+    <!-- Measured Result Dot Callout (88.92) -->
+    <circle cx="762" cy="23" r="11" class="marker-dot" filter="url(#greenGlow)"/>
+    <text x="762" y="64" class="label-value" text-anchor="middle">88.92</text>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- ROW 2: BIAS10_PM (Phase Margin) -->
+  <!-- ========================================== -->
+  <g transform="translate(0, 150)">
+    <!-- Label -->
+    <text x="30" y="28" class="label-title">BIAS10_PM (Phase Margin)</text>
+    
+    <!-- Component Bounding Box -->
+    <rect x="290" y="0" width="650" height="46" class="bounding-box"/>
+    <use href="#grid-template" x="290" y="0"/>
+    
+    <!-- Base Slider Track -->
+    <line x1="305" y1="23" x2="925" y2="23" class="slider-track"/>
+    
+    <!-- Spec Boundary Target Line (> 45°) -->
+    <line x1="506" y1="0" x2="506" y2="46" class="threshold-line"/>
+    <text x="506" y="-10" class="label-spec" text-anchor="middle">&gt; 45°</text>
+    
+    <!-- Extreme Constraints Text -->
+    <text x="290" y="64" class="label-value" text-anchor="start">88.03</text>
+    <text x="940" y="64" class="label-value" text-anchor="end">100.8</text>
+    
+    <!-- Measured Result Dot Callout (92.6) -->
+    <circle cx="651" cy="23" r="11" class="marker-dot" filter="url(#greenGlow)"/>
+    <text x="651" y="64" class="label-value" text-anchor="middle">92.6</text>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- ROW 3: BIAS10_GM (Gain Margin) -->
+  <!-- ========================================== -->
+  <g transform="translate(0, 260)">
+    <!-- Label -->
+    <text x="30" y="28" class="label-title">BIAS10_GM (Gain Margin)</text>
+    
+    <!-- Component Bounding Box -->
+    <rect x="290" y="0" width="650" height="46" class="bounding-box"/>
+    <use href="#grid-template" x="290" y="0"/>
+    
+    <!-- Base Slider Track -->
+    <line x1="305" y1="23" x2="925" y2="23" class="slider-track"/>
+    
+    <!-- Spec Boundary Target Line (> 10 dB) -->
+    <line x1="435" y1="0" x2="435" y2="46" class="threshold-line"/>
+    <text x="435" y="-10" class="label-spec" text-anchor="middle">&gt; 10 dB</text>
+    
+    <!-- Extreme Constraints Text -->
+    <text x="290" y="64" class="label-value" text-anchor="start">11.92</text>
+    <text x="940" y="64" class="label-value" text-anchor="end">29</text>
+    
+    <!-- Measured Result Dot Callout (17.84) -->
+    <circle cx="525" cy="23" r="11" class="marker-dot" filter="url(#greenGlow)"/>
+    <text x="525" y="64" class="label-value" text-anchor="middle">17.84</text>
+  </g>
+</svg>
